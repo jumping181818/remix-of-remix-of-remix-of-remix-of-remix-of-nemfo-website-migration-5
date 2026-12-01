@@ -1,0 +1,11 @@
+export const RAKSA_MENU_HALAMAN = {
+  program: { judul: "Program Lingkungan", deskripsi: "Lima pilihan aksi Raksa Bumi Garut untuk hulu, sungai, pesisir, dan ruang publik." },
+  peta: { judul: "Bentang Alam Garut", deskripsi: "Kenali wilayah aksi Raksa Bumi Garut, dari kawasan resapan hingga pesisir selatan." },
+  rancang: { judul: "Rancang Aksi", deskripsi: "Susun rencana kegiatan lingkungan bersama tim, komunitas, atau sekolah di Garut." },
+  gabung: { judul: "Bergabung & Berkolaborasi", deskripsi: "Jalur relawan, kemitraan CSR, dan kegiatan pendidikan bersama Raksa Bumi Garut." },
+  tentang: { judul: "Tentang Raksa Bumi", deskripsi: "Ngajaga Lembur, Ngaraksa Bumi — semangat gerakan lingkungan Raksa Bumi Garut." },
+} as const;
+
+export function cariHalamanRaksa(id: string) {
+  return Object.entries(RAKSA_MENU_HALAMAN).find(([key]) => key === id)?.[1];
+}
