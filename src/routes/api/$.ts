@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { createClient } from "@supabase/supabase-js";
+import { EVENT_SEEDS, eventSeedBySlug } from "@/data/event-seed";
 import { buildNotifications } from "@/data/notifications";
 import { PUBLIC_NEWS_COLUMNS } from "@/lib/security-policy";
 
@@ -20,6 +21,8 @@ const TABLES: Record<string, { table: string; columns?: string; order?: string; 
 const camel = (s: string) => s.replace(/_([a-z])/g, (_, c) => c.toUpperCase());
 const toCamel = (row: Record<string, unknown>) =>
   Object.fromEntries(Object.entries(row).map(([k, v]) => [camel(k), v]));
+const fallbackEvents = () =>
+  EVENT_SEEDS.map((e, i) => toCamel({ id: i + 1, banner_image: e.image, ...e }));
 
 const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), {
@@ -57,7 +60,14 @@ export const Route = createFileRoute("/api/$")({
 
         const sb = client();
         if (!sb) {
-          if (name === "stats") return json({ events: 0 });
+          if (name === "stats") return json({ events: EVENT_SEEDS.length });
+          if (name === "events") {
+            if (parts.length === 1) return json(fallbackEvents());
+            if (parts.length === 2 && idOrSlug) {
+              const seed = eventSeedBySlug(idOrSlug);
+              return seed ? json(toCamel({ id: 1, banner_image: seed.image, ...seed })) : json({ error: "Not found" }, 404);
+            }
+          }
           return parts.length === 2 ? json({ error: "Not found" }, 404) : json([]);
         }
 
@@ -93,7 +103,13 @@ export const Route = createFileRoute("/api/$")({
           const col = cfg.table === "site_settings" ? "key" : isId ? "id" : "slug";
           const { data, error } = await q.eq(col, idOrSlug).maybeSingle();
           if (error) return json({ error: "Gagal memuat data" }, 500);
-          if (!data) return json({ error: "Not found" }, 404);
+          if (!data) {
+            if (name === "events") {
+              const seed = eventSeedBySlug(idOrSlug);
+              if (seed) return json(toCamel({ id: 1, banner_image: seed.image, ...seed }));
+            }
+            return json({ error: "Not found" }, 404);
+          }
           return json(toCamel(data));
         }
         if (parts.length > 2) return json({ error: "Not found" }, 404);
@@ -105,9 +121,11 @@ export const Route = createFileRoute("/api/$")({
         if (error) {
           // Lists degrade to empty so a missing/unreachable table never blanks the page.
           console.error(error);
-          return json([]);
+          return json(name === "events" ? fallbackEvents() : []);
         }
-        return json((data ?? []).map(toCamel));
+        const rows = (data ?? []).map(toCamel);
+        if (name === "events" && rows.length === 0) return json(fallbackEvents());
+        return json(rows);
       },
     },
   },
