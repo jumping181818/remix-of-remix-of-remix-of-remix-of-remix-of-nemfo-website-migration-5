@@ -13,6 +13,7 @@ const MENU: { href: string; label: string; Icon: LucideIcon }[] = [
   { href: "/raksa-bumi/raksa-cai", label: "Cai", Icon: Droplets },
   { href: "/raksa-bumi/raksa-basisir", label: "Basisir", Icon: Waves },
   { href: "/raksa-bumi/raksa-runtah", label: "Runtah", Icon: Recycle },
+  { href: "/raksa-bumi/jual-sampah", label: "Jual Sampah", Icon: Recycle },
   { href: "/raksa-bumi/jejak-plogging", label: "Plogging", Icon: Footprints },
   { href: "/raksa-bumi/program", label: "Program", Icon: Leaf },
   { href: "/raksa-bumi/peta", label: "Peta", Icon: Map },

@@ -75,5 +75,6 @@ Migrasi dari GitHub (yuhiiii1212/…nemfo-website-migration-5) ke proyek ini.
 - [x] Raksa Bumi: menu bawah konsisten pada detail program; seluruh sepuluh menu, filter program, peta, dan rencana WhatsApp diuji.
 
 ## Konten ikut saat di-remix (Des 2026)
+- [x] Raksa Bumi: menu Jual Sampah untuk semua sampah yang bisa didaur ulang, rincian per jenis dan berat, serta pengajuan WhatsApp; harga dikonfirmasi tim.
 - [x] Pulihkan logo loading Raksa Bumi (`src/assets/raksa-bumi-logo.jpg`) dan tanamkan langsung di dalam web
 - [x] Tanamkan semua konten situs ke dalam web (slide beranda, mitra, portofolio acara, isi halaman, penawaran klien, dan fallback `/api/events`) agar tetap tampil setelah di-remix

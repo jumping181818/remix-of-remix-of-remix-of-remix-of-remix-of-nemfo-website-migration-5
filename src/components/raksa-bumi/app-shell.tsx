@@ -1,10 +1,11 @@
 import type { ReactNode } from "react";
-import { Home, Leaf, Map, Sprout, Users } from "lucide-react";
+import { Home, Leaf, Map, Recycle, Sprout, Users } from "lucide-react";
 import { Link, useLocation } from "@/lib/wouter";
 
 const NAV = [
   { href: "/raksa-bumi", label: "Beranda", Icon: Home },
   { href: "/raksa-bumi/program", label: "Program", Icon: Leaf },
+  { href: "/raksa-bumi/jual-sampah", label: "Jual Sampah", Icon: Recycle },
   { href: "/raksa-bumi/rancang", label: "Aksi", Icon: Sprout, tengah: true },
   { href: "/raksa-bumi/peta", label: "Peta", Icon: Map },
   { href: "/raksa-bumi/gabung", label: "Gabung", Icon: Users },
@@ -16,7 +17,7 @@ export function AppShellRaksa({ children }: { children: ReactNode }) {
   return (
     <div className="na-page rb-app min-h-screen overflow-x-clip">
       <div className="w-full px-3.5 pb-32 pt-3 sm:px-6 lg:px-10 lg:pt-5">{children}</div>
-      <nav aria-label="Menu Raksa Bumi" className="rb-bottomnav fixed inset-x-0 bottom-3 z-40 mx-auto grid w-[calc(100%-1.75rem)] max-w-[26rem] grid-cols-5 rounded-[1.6rem] p-1.5">
+      <nav aria-label="Menu Raksa Bumi" className="rb-bottomnav fixed inset-x-0 bottom-3 z-40 mx-auto grid w-[calc(100%-1.75rem)] max-w-[28rem] grid-cols-6 rounded-[1.6rem] p-1.5">
         {NAV.map(({ href, label, Icon, tengah }) => {
           const aktif = lokasi === href;
           return (

@@ -2418,6 +2418,10 @@ html, body, #root {
 .rb-app { background-color: oklch(0.95 0.012 140); background-image: radial-gradient(color-mix(in oklab, var(--na-accent) 14%, transparent) 1px, transparent 1.5px); background-size: 22px 22px; }
 .rb-search { background: linear-gradient(135deg, var(--na-forest-card), var(--na-forest)); box-shadow: 0 10px 24px -14px var(--na-forest); }
 .rb-card { background: var(--na-surface); border: 1px solid var(--na-border); box-shadow: 0 12px 28px -20px color-mix(in oklab, var(--na-forest) 60%, transparent); }
+.rb-sale-label { display: flex; flex-direction: column; gap: .5rem; min-width: 0; font-size: .75rem; font-weight: 600; }
+.rb-sale-label input, .rb-sale-label select, .rb-sale-label textarea { width: 100%; min-width: 0; border: 1px solid var(--na-border); border-radius: .5rem; background: var(--na-surface); color: var(--na-ink); padding: .75rem; font-size: 1rem; font-weight: 400; }
+.rb-sale-label :is(input, select, textarea):focus-visible { outline: 2px solid var(--na-accent); outline-offset: 2px; }
+.rb-sale :is(.border-t, .border-l, .border-b, .border-y) { border-color: var(--na-border); }
 .rb-ikon-bulat { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; flex-shrink: 0; border-radius: 999px; background: var(--na-band); color: var(--na-accent); }
 .rb-poin { background: color-mix(in oklab, var(--na-warm) 18%, var(--na-surface)); border: 1px solid color-mix(in oklab, var(--na-warm) 45%, transparent); }
 .rb-menu-tile { display: grid; place-items: center; width: clamp(2.45rem, 12vw, 3.4rem); height: clamp(2.45rem, 12vw, 3.4rem); border-radius: 1.1rem; color: var(--na-warm); background: linear-gradient(145deg, var(--na-forest-card), var(--na-forest)); box-shadow: 0 8px 18px -10px var(--na-forest), inset 0 1px 0 color-mix(in oklab, white 15%, transparent); transition: transform .2s ease; }
