@@ -2430,6 +2430,7 @@ html, body, #root {
 .rb-menu-pages::-webkit-scrollbar { display: none; }
 .rb-menu-dot { width: .4rem; height: .4rem; border-radius: 999px; background: var(--na-border); }
 .rb-menu-dot[data-aktif="true"] { width: 1.2rem; background: var(--na-accent); }
+@media (width < 640px) { .rb-menu-pages .rb-menu-tile { width: 2.25rem; height: 2.25rem; border-radius: .8rem; } }
 .rb-cerita { background: var(--na-forest); box-shadow: 0 16px 32px -20px var(--na-forest); }
 .rb-kupon { position: relative; display: block; color: var(--na-forest-ink); box-shadow: 0 12px 24px -16px var(--na-forest); }
 .rb-kupon::before, .rb-kupon::after { content: ""; position: absolute; right: 30%; width: .9rem; height: .9rem; border-radius: 999px; background: oklch(0.95 0.012 140); }
