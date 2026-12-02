@@ -48,7 +48,7 @@ describe("Pasar Seni Garut program brand name", () => {
 
   it("Raksa Bumi footer line labels the program Nempo × Kala Muda", () => {
     const page = readFileSync(
-      resolve(process.cwd(), "src/pages/raksa-bumi.tsx"),
+      resolve(process.cwd(), "src/components/raksa-bumi/footer-raksa.tsx"),
       "utf8",
     );
     expect(page).toContain(`Program ${MEREK}`);

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ArrowUpRight, BookOpen, CalendarDays, Droplets, Footprints, HandHeart, Info, Leaf, Map, MapPin, Recycle, Search, Camera, Sprout, Trees, Users, Waves, type LucideIcon } from "lucide-react";
+import { ArrowUpRight, CalendarDays, Droplets, Footprints, HandHeart, Info, Leaf, Map, MapPin, Recycle, Search, Camera, Sprout, Trees, Users, Waves, type LucideIcon } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { PembukaRaksa } from "@/components/raksa-bumi/pembuka-raksa";
 import { AppShellRaksa } from "@/components/raksa-bumi/app-shell";
@@ -213,9 +213,6 @@ export default function RaksaBumiPage() {
         <Link href="/raksa-bumi/rancang" className="na-btn-primary shrink-0 rounded-full px-4 py-2 text-xs font-bold">Mulai</Link>
       </section>
 
-      <p className="mt-8 flex items-center justify-center gap-1.5 text-[11px]" style={{ color: "var(--na-muted)" }}>
-        <BookOpen className="h-3.5 w-3.5" /> {RAKSA_BUMI.nama} · <Link href="/program" className="font-bold underline">Program Nempo × Kala Muda</Link>
-      </p>
     </AppShellRaksa>
   );
 }

@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { Home, Leaf, Map, Recycle, Sprout, Users } from "lucide-react";
 import { Link, useLocation } from "@/lib/wouter";
+import { FooterRaksa } from "@/components/raksa-bumi/footer-raksa";
 
 const NAV = [
   { href: "/raksa-bumi", label: "Beranda", Icon: Home },
@@ -16,7 +17,7 @@ export function AppShellRaksa({ children }: { children: ReactNode }) {
   const [lokasi] = useLocation();
   return (
     <div className="na-page rb-app min-h-screen overflow-x-clip">
-      <div className="w-full px-3.5 pb-32 pt-3 sm:px-6 lg:px-10 lg:pt-5">{children}</div>
+      <div className="w-full px-3.5 pb-32 pt-3 sm:px-6 lg:px-10 lg:pt-5">{children}<FooterRaksa /></div>
       <nav aria-label="Menu Raksa Bumi" className="rb-bottomnav fixed inset-x-0 bottom-3 z-40 mx-auto grid w-[calc(100%-1.75rem)] max-w-[28rem] grid-cols-6 rounded-[1.6rem] p-1.5">
         {NAV.map(({ href, label, Icon, tengah }) => {
           const aktif = lokasi === href;

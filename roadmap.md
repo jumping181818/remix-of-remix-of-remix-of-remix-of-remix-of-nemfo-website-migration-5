@@ -82,3 +82,5 @@ Migrasi dari GitHub (yuhiiii1212/…nemfo-website-migration-5) ke proyek ini.
 - [x] Raksa Bumi: setiap menu punya isi; Jual Sampah punya daftar jenis yang bisa diketuk
 - [x] Raksa Bumi: font web normal
 - [x] Raksa Bumi: tanpa ikon bintang, nomor dikurangi
+- [x] Raksa: tes Tanya kategori sampah dengan foto nyata
+- [x] Raksa: perbagus footer
