@@ -8,7 +8,7 @@ import { PetaBentangGarut } from "@/components/raksa-bumi/peta-bentang-garut";
 import { SimulasiAksiGarut } from "@/components/raksa-bumi/simulasi-aksi";
 import { RAKSA_BUMI, ZONA_FILTER, filterProgramGarut, raksaBumiConsultUrl, type ZonaGarut } from "@/data/raksa-bumi";
 import { cariHalamanRaksa } from "@/data/raksa-bumi-menu";
-import logo from "@/assets/raksa-bumi-logo.jpg.asset.json";
+import logo from "@/assets/raksa-bumi-logo.jpg";
 
 export default function RaksaBumiMenuPage({ halaman }: { halaman: string }) {
   const [zona, setZona] = useState<ZonaGarut>("semua");
@@ -19,7 +19,7 @@ export default function RaksaBumiMenuPage({ halaman }: { halaman: string }) {
       <SEO title={`${info.judul} — Raksa Bumi Garut`} description={info.deskripsi} path={`/raksa-bumi/${halaman}`} />
       <header className="rb-section-header">
         <Button asChild variant="ghost" size="icon"><Link href="/raksa-bumi" aria-label="Kembali ke beranda Raksa Bumi"><ArrowLeft /></Link></Button>
-        <Link href="/raksa-bumi" className="flex items-center gap-2 text-sm font-bold"><img src={logo.url} width={36} height={36} className="rounded-md" alt="Logo Raksa Bumi Garut" />Raksa Bumi Garut</Link>
+        <Link href="/raksa-bumi" className="flex items-center gap-2 text-sm font-bold"><img src={logo} width={36} height={36} className="rounded-md" alt="Logo Raksa Bumi Garut" />Raksa Bumi Garut</Link>
       </header>
       <KepalaHalaman judul={info.judul} label="Raksa Bumi Garut" />
 
@@ -52,7 +52,7 @@ export default function RaksaBumiMenuPage({ halaman }: { halaman: string }) {
         <section className="rb-about-cover relative overflow-hidden rounded-lg">
           <img src={RAKSA_BUMI.heroFoto} alt={RAKSA_BUMI.heroAlt} className="absolute inset-0 h-full w-full object-cover" />
           <div className="na-hero-scrim absolute inset-0" />
-          <div className="relative max-w-2xl px-6 py-12 sm:px-10"><img src={logo.url} alt="Logo Raksa Bumi Garut" width={88} height={88} className="rounded-lg" /><h2 className="na-display mt-6 text-xl sm:text-2xl">{RAKSA_BUMI.semboyan}</h2><p className="mt-4 text-sm leading-relaxed">{RAKSA_BUMI.subjudul}</p></div>
+          <div className="relative max-w-2xl px-6 py-12 sm:px-10"><img src={logo} alt="Logo Raksa Bumi Garut" width={88} height={88} className="rounded-lg" /><h2 className="na-display mt-6 text-xl sm:text-2xl">{RAKSA_BUMI.semboyan}</h2><p className="mt-4 text-sm leading-relaxed">{RAKSA_BUMI.subjudul}</p></div>
         </section>
         <section className="py-8"><h2 className="na-display text-xl">Dari hulu sampai hilir</h2><div className="mt-5 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">{RAKSA_BUMI.bentang.map((b) => <div key={b.id}><p className="rb-section-kicker">{b.wilayah}</p><h3 className="mt-2 text-base font-bold">{b.judul}</h3><p className="rb-section-muted mt-2 text-sm leading-relaxed">{b.aksi}</p></div>)}</div></section>
         <Button asChild className="na-btn-primary"><Link href="/raksa-bumi/gabung">Jadi bagian dari gerakan<ArrowUpRight /></Link></Button>

@@ -6,9 +6,7 @@ import { AppShellRaksa } from "@/components/raksa-bumi/app-shell";
 import { BannerGeserRaksa } from "@/components/raksa-bumi/banner-geser";
 import { RAKSA_BUMI, ZONA_FILTER, filterProgramGarut, raksaBumiConsultUrl, type ZonaGarut } from "@/data/raksa-bumi";
 import { Link, navigate } from "@/lib/wouter";
-import raksaBumiLogoAsset from "@/assets/raksa-bumi-logo.jpg.asset.json";
-
-const raksaBumiLogo = raksaBumiLogoAsset.url;
+import raksaBumiLogo from "@/assets/raksa-bumi-logo.jpg";
 
 const MENU: { href: string; label: string; Icon: LucideIcon }[] = [
   { href: "/raksa-bumi/raksa-leuweung", label: "Leuweung", Icon: Trees },

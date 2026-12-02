@@ -5,7 +5,7 @@ import { AppShellRaksa } from "@/components/raksa-bumi/app-shell";
 import RaksaBumiMenuPage from "@/pages/raksa-bumi-menu";
 import { cariHalamanRaksa } from "@/data/raksa-bumi-menu";
 import { RAKSA_BUMI, raksaBumiProgramWaUrl } from "@/data/raksa-bumi";
-import raksaBumiLogoAsset from "@/assets/raksa-bumi-logo.jpg.asset.json";
+import raksaBumiLogo from "@/assets/raksa-bumi-logo.jpg";
 
 export default function RaksaBumiProgramPage() {
   const [lokasi] = useLocation();
@@ -20,7 +20,7 @@ export default function RaksaBumiProgramPage() {
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
           <Link href="/raksa-bumi" className="inline-flex items-center gap-2 text-sm font-bold">
             <ArrowLeft className="h-4 w-4" />
-            <img src={raksaBumiLogoAsset.url} alt="" width={28} height={28} className="h-7 w-7 rounded-md object-cover" />
+            <img src={raksaBumiLogo} alt="" width={28} height={28} className="h-7 w-7 rounded-md object-cover" />
             {RAKSA_BUMI.nama}
           </Link>
         </div>
