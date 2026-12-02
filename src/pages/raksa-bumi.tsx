@@ -9,6 +9,7 @@ import { Link, navigate } from "@/lib/wouter";
 import raksaBumiLogo from "@/assets/raksa-bumi-logo.jpg";
 import { KartuPahlawanBumi } from "@/components/raksa-bumi/pahlawan-bumi";
 import { RingkasanJadwalRaksa } from "@/components/raksa-bumi/jadwal-kegiatan";
+import { MenuPaginatedRaksa } from "@/components/raksa-bumi/menu-paginated";
 
 const MENU: { href: string; label: string; Icon: LucideIcon }[] = [
   { href: "/raksa-bumi/raksa-leuweung", label: "Leuweung", Icon: Trees },
@@ -116,14 +117,7 @@ export default function RaksaBumiPage() {
       </div>
 
       {/* Menu grid */}
-      <nav aria-label="Menu program" className="mt-6 grid grid-cols-6 gap-x-1 gap-y-4 sm:gap-x-2">
-        {MENU.map(({ href, label, Icon }) => (
-          <Link key={href} href={href} className="rb-menu-ikon flex flex-col items-center gap-1.5 text-center">
-            <span className="rb-menu-tile"><Icon className="h-6 w-6" /></span>
-            <span className="text-[11px] font-bold leading-tight">{label}</span>
-          </Link>
-        ))}
-      </nav>
+      <MenuPaginatedRaksa items={MENU} />
 
       <div className="mt-7"><KartuPahlawanBumi /></div>
       <RingkasanJadwalRaksa />

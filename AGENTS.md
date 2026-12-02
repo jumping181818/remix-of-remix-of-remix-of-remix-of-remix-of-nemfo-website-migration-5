@@ -30,6 +30,7 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Architecture rules
+- Raksa home icon navigation uses a scroll-snap paginated component and a tested browser-safe page splitter; why: menu overflow stays accessible by swipe, arrows, and page indicators without adding rows.
 - Raksa activity agendas share browser-safe data between home and the schedule leaf page; draft dates and locations use an explicit unconfirmed status independent of date presence, and inquiries use the existing WhatsApp contact; why: owner-requested proposed schedules must never imply confirmed events.
 - Raksa waste-sale inquiries use a browser-safe validated multi-item helper and the existing consultation WhatsApp, without database persistence or invented rates; why: visitors can submit sorted materials while acceptance and pricing remain subject to team confirmation.
 - Raksa AI waste suggestions run server-side via the AI Gateway SDK (default text model, strict JSON schema, photo as data URL ≤4 MB, nothing stored), never show prices, and only prefill the sale form; why: residents get guidance while the team still confirms acceptance.

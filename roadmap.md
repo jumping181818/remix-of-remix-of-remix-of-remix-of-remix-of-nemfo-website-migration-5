@@ -90,3 +90,4 @@ Migrasi dari GitHub (yuhiiii1212/…nemfo-website-migration-5) ke proyek ini.
 
 - [x] Raksa Bumi: menu jadwal kegiatan, ringkasan beranda, filter aksi bersih/event, dan rencana tanpa tanggal rekaan; diuji di ponsel dan komputer.
 - [x] Susunkan usulan agenda Desember beserta tanggal, jam, wilayah, dan persiapan; tandai belum terkonfirmasi di beranda, jadwal, dan pesan WhatsApp.
+- [x] Menu Raksa: lima menu per baris, dua baris per slide, sisanya di slide berikutnya dengan geser dan panah.
