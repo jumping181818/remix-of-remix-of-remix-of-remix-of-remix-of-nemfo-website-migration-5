@@ -5,6 +5,7 @@ import { AppShellRaksa } from "@/components/raksa-bumi/app-shell";
 import RaksaBumiMenuPage from "@/pages/raksa-bumi-menu";
 import { cariHalamanRaksa } from "@/data/raksa-bumi-menu";
 import { RAKSA_BUMI, raksaBumiProgramWaUrl } from "@/data/raksa-bumi";
+import { LEUWEUNG } from "@/data/raksa-leuweung";
 import raksaBumiLogo from "@/assets/raksa-bumi-logo.jpg";
 
 export default function RaksaBumiProgramPage() {
@@ -66,6 +67,8 @@ export default function RaksaBumiProgramPage() {
             </aside>
           </section>
 
+          {p.id === "raksa-leuweung" && <DetailLeuweung waUrl={raksaBumiProgramWaUrl(p.namaSunda)} />}
+
           <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
             <h2 className="na-display text-xl">Program Lainnya</h2>
             <div className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
@@ -82,4 +85,62 @@ export default function RaksaBumiProgramPage() {
       )}
     </AppShellRaksa>
   );
+}
+
+function DetailLeuweung({ waUrl }: { waUrl: string }) {
+  const L = LEUWEUNG;
+  return <div className="mx-auto max-w-6xl space-y-14 px-4 pb-16 sm:px-6">
+    <blockquote className="rb-cerita relative overflow-hidden rounded-3xl p-6 sm:p-10">
+      <img src="/media/raksa-bumi/aksi-tanam-pohon.webp" alt="" className="absolute inset-0 h-full w-full object-cover opacity-25" loading="lazy" />
+      <div className="relative max-w-2xl">
+        <p className="na-display text-[clamp(1.25rem,4.5vw,2rem)] leading-snug" style={{ color: "var(--na-forest-ink)" }}>“{L.kutipan}”</p>
+        <p className="mt-3 text-sm" style={{ color: "var(--na-forest-muted)" }}>{L.artiKutipan}</p>
+      </div>
+    </blockquote>
+
+    <section>
+      <h2 className="na-display text-xl">Kenapa hulu Garut penting</h2>
+      <div className="mt-5 grid gap-4 sm:grid-cols-3">
+        {L.alasan.map(({ Icon, judul, isi }) => <div key={judul} className="rb-card rounded-2xl p-5"><span className="rb-ikon-bulat"><Icon className="h-5 w-5" /></span><h3 className="mt-4 text-base font-bold">{judul}</h3><p className="mt-1 text-sm leading-relaxed" style={{ color: "var(--na-muted)" }}>{isi}</p></div>)}
+      </div>
+    </section>
+
+    <section>
+      <h2 className="na-display text-xl">Bibit yang kami tanam</h2>
+      <div className="mt-5 grid gap-4 sm:grid-cols-3">
+        {L.bibit.map((b) => <div key={b.nama} className="relative overflow-hidden rounded-2xl border p-5" style={{ borderColor: "var(--na-border)", background: "linear-gradient(160deg, color-mix(in oklab, var(--na-accent) 10%, transparent), transparent 60%)" }}>
+          <Sprout className="absolute -right-3 -top-3 h-20 w-20 opacity-10" />
+          <h3 className="text-lg font-bold">{b.nama}</h3><p className="text-xs italic" style={{ color: "var(--na-accent)" }}>{b.latin}</p>
+          <p className="mt-3 text-sm leading-relaxed" style={{ color: "var(--na-muted)" }}>{b.peran}</p>
+        </div>)}
+      </div>
+    </section>
+
+    <section className="grid gap-8 md:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
+      <div>
+        <h2 className="na-display text-xl">Satu hari di lereng</h2>
+        <ol className="mt-5 space-y-0">
+          {L.alur.map((a) => <li key={a.judul} className="relative border-l-2 pb-6 pl-6 last:pb-0" style={{ borderColor: "var(--na-accent)" }}>
+            <span className="absolute -left-[7px] top-1 h-3 w-3 rounded-full" style={{ background: "var(--na-accent)" }} />
+            <h3 className="text-base font-bold">{a.judul}</h3><p className="mt-1 text-sm leading-relaxed" style={{ color: "var(--na-muted)" }}>{a.isi}</p>
+          </li>)}
+        </ol>
+      </div>
+      <div className="h-fit rounded-3xl border p-6" style={{ borderColor: "var(--na-border)" }}>
+        <h2 className="text-base font-bold">Yang perlu dibawa</h2>
+        <ul className="mt-3 space-y-2">{L.bawa.map((x) => <li key={x} className="flex items-start gap-2 text-sm"><Check className="mt-0.5 h-4 w-4 shrink-0" style={{ color: "var(--na-accent)" }} />{x}</li>)}</ul>
+        <p className="mt-4 text-xs" style={{ color: "var(--na-muted)" }}>Bibit, ajir, dan alat tanam disiapkan tim di lokasi.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2 className="na-display text-xl">Pilih cara ikut</h2>
+      <div className="mt-5 grid gap-4 sm:grid-cols-3">
+        {L.jalur.map(({ Icon, judul, isi }) => <a key={judul} href={waUrl} target="_blank" rel="noopener noreferrer" className="rb-card group flex flex-col rounded-2xl p-5">
+          <span className="rb-ikon-bulat"><Icon className="h-5 w-5" /></span><h3 className="mt-4 text-base font-bold">{judul}</h3><p className="mt-1 flex-1 text-sm leading-relaxed" style={{ color: "var(--na-muted)" }}>{isi}</p>
+          <span className="mt-4 inline-flex items-center gap-1 text-sm font-bold" style={{ color: "var(--na-accent)" }}>Tanya via WhatsApp <ArrowUpRight className="h-4 w-4" /></span>
+        </a>)}
+      </div>
+    </section>
+  </div>;
 }
