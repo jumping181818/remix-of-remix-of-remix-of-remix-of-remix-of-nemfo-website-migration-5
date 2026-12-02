@@ -178,7 +178,7 @@ export default function RaksaBumiPage() {
       </section>
 
       <p className="mt-8 flex items-center justify-center gap-1.5 text-[11px]" style={{ color: "var(--na-muted)" }}>
-        <BookOpen className="h-3.5 w-3.5" /> {RAKSA_BUMI.nama} · <Link href="/program" className="font-bold underline">Program Nempo</Link>
+        <BookOpen className="h-3.5 w-3.5" /> {RAKSA_BUMI.nama} · <Link href="/program" className="font-bold underline">Program Nempo × Kala Muda</Link>
       </p>
     </AppShellRaksa>
   );
