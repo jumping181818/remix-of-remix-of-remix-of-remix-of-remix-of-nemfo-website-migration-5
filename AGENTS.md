@@ -30,6 +30,7 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Architecture rules
+- Raksa activity agendas share browser-safe proposed activity data between home and the schedule leaf page; dates remain unset until owner confirmation and inquiries use the existing WhatsApp contact; why: visitors can explore plans without mistaking sample activities for confirmed events.
 - Raksa waste-sale inquiries use a browser-safe validated multi-item helper and the existing consultation WhatsApp, without database persistence or invented rates; why: visitors can submit sorted materials while acceptance and pricing remain subject to team confirmation.
 - Raksa AI waste suggestions run server-side via the AI Gateway SDK (default text model, strict JSON schema, photo as data URL ≤4 MB, nothing stored), never show prices, and only prefill the sale form; why: residents get guidance while the team still confirms acceptance.
 - Raksa Bumi menu sections use explicit leaf routes and shared browser-safe section metadata, while program details keep the dynamic route and the same navigation shell; why: every home menu has a real destination and consistent navigation without duplicating content.

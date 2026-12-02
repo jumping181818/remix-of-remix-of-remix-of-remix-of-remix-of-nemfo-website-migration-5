@@ -11,6 +11,7 @@ import { cariHalamanRaksa } from "@/data/raksa-bumi-menu";
 import logo from "@/assets/raksa-bumi-logo.jpg";
 import { JualSampahRaksa } from "@/components/raksa-bumi/jual-sampah";
 import { PahlawanBumi } from "@/components/raksa-bumi/pahlawan-bumi";
+import { JadwalKegiatanRaksa } from "@/components/raksa-bumi/jadwal-kegiatan";
 
 export default function RaksaBumiMenuPage({ halaman }: { halaman: string }) {
   const [zona, setZona] = useState<ZonaGarut>("semua");
@@ -26,6 +27,7 @@ export default function RaksaBumiMenuPage({ halaman }: { halaman: string }) {
       <div data-no-deer={halaman === "pahlawan-bumi" ? true : undefined}><KepalaHalaman judul={info.judul} label="Raksa Bumi Garut" /></div>
       {halaman === "jual-sampah" && <JualSampahRaksa />}
       {halaman === "pahlawan-bumi" && <PahlawanBumi />}
+      {halaman === "jadwal" && <JadwalKegiatanRaksa />}
 
       {halaman === "program" && <main>
         <div className="mb-5 flex flex-wrap gap-2" aria-label="Wilayah program">

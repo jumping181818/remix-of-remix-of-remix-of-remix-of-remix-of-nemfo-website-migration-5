@@ -8,6 +8,7 @@ import { RAKSA_BUMI, ZONA_FILTER, filterProgramGarut, raksaBumiConsultUrl, type 
 import { Link, navigate } from "@/lib/wouter";
 import raksaBumiLogo from "@/assets/raksa-bumi-logo.jpg";
 import { KartuPahlawanBumi } from "@/components/raksa-bumi/pahlawan-bumi";
+import { RingkasanJadwalRaksa } from "@/components/raksa-bumi/jadwal-kegiatan";
 
 const MENU: { href: string; label: string; Icon: LucideIcon }[] = [
   { href: "/raksa-bumi/raksa-leuweung", label: "Leuweung", Icon: Trees },
@@ -21,6 +22,7 @@ const MENU: { href: string; label: string; Icon: LucideIcon }[] = [
   { href: "/raksa-bumi/rancang", label: "Rancang", Icon: Sprout },
   { href: "/raksa-bumi/gabung", label: "Gabung", Icon: HandHeart },
   { href: "/raksa-bumi/pahlawan-bumi", label: "Pahlawan Bumi", Icon: Users },
+  { href: "/raksa-bumi/jadwal", label: "Jadwal", Icon: CalendarDays },
   { href: "/raksa-bumi/tentang", label: "Tentang", Icon: Info },
 ];
 
@@ -124,6 +126,7 @@ export default function RaksaBumiPage() {
       </nav>
 
       <div className="mt-7"><KartuPahlawanBumi /></div>
+      <RingkasanJadwalRaksa />
 
       {/* Sorotan Jual Sampah + AI */}
       <Link href="/raksa-bumi/jual-sampah" className="rb-card mt-7 grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-3 rounded-3xl p-4">
