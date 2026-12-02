@@ -93,3 +93,6 @@ Migrasi dari GitHub (yuhiiii1212/…nemfo-website-migration-5) ke proyek ini.
 - [x] Menu Raksa: lima menu per baris, dua baris per slide, sisanya di slide berikutnya dengan geser dan panah.
 - [x] Hapus panah menu Raksa dan kecilkan ikon serta jarak dua baris di HP; pertahankan geser dan titik halaman.
 - [x] Lengkapi Tanya kategori: foto unggahan, saran kategori dan persiapan jelas melalui AI Gateway; foto nyata tanpa penjelasan menghasilkan Plastik dan empat langkah, hasil berhasil masuk ke formulir.
+- [x] Ganti banner atas beranda Raksa dengan poster ilustrasi pelajar SMA membuang sampah pada tempatnya, bersih-bersih, dan membuat kerajinan daur ulang.
+- [x] Tambahkan kalender sampah bergaya Jepang di beranda Raksa; pola pemilahan contoh, bukan jadwal pengangkutan resmi; kategori, persiapan, dan pergantian bulan diuji di HP dan komputer.
+- [x] Batasi rusa bergerak ke web utama Nempo; tidak muncul di halaman program dan Raksa, tetap ada di beranda Nempo.

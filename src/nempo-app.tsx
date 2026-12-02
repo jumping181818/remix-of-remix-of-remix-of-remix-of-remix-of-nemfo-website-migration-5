@@ -14,6 +14,7 @@ import { ErrorBoundary } from "@/components/error-boundary";
 import { NetworkStatus } from "@/components/network-status";
 import { JingleMiniPlayer } from "@/components/jingle-mini-player";
 import { ScrollDeer } from "@/components/scroll-deer";
+import { tampilkanRusa } from "@/lib/deer-visibility";
 
 const Splash = lazyWithRetry(() => import("@/pages/splash"));
 const Home = lazyWithRetry(() => import("@/pages/home"));
@@ -119,8 +120,7 @@ function Router() {
   }, []);
   return (
     <>
-    {/* sepasang rusa ikut gulir di semua halaman; dipasang ulang tiap pindah halaman */}
-    <ScrollDeer key={location} />
+    {tampilkanRusa(location) && <ScrollDeer key={location} />}
     <AnimatePresence mode="wait" initial={false}>
       <motion.div
         key={`${location}#${contentVersion}`}

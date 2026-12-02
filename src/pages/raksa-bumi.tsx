@@ -7,9 +7,11 @@ import { BannerGeserRaksa } from "@/components/raksa-bumi/banner-geser";
 import { RAKSA_BUMI, ZONA_FILTER, filterProgramGarut, raksaBumiConsultUrl, type ZonaGarut } from "@/data/raksa-bumi";
 import { Link, navigate } from "@/lib/wouter";
 import raksaBumiLogo from "@/assets/raksa-bumi-logo.jpg";
+import raksaPelajarPoster from "@/assets/raksa-pelajar-poster.webp";
 import { KartuPahlawanBumi } from "@/components/raksa-bumi/pahlawan-bumi";
 import { RingkasanJadwalRaksa } from "@/components/raksa-bumi/jadwal-kegiatan";
 import { MenuPaginatedRaksa } from "@/components/raksa-bumi/menu-paginated";
+import { KalenderSampahRaksa } from "@/components/raksa-bumi/kalender-sampah";
 
 const MENU: { href: string; label: string; Icon: LucideIcon }[] = [
   { href: "/raksa-bumi/raksa-leuweung", label: "Leuweung", Icon: Trees },
@@ -46,8 +48,7 @@ export default function RaksaBumiPage() {
 
       {/* Kartu sampul bermerek */}
       <section className="relative -mx-3.5 -mt-3 overflow-hidden rounded-b-[2rem] shadow-xl sm:-mx-6 lg:-mx-10 lg:-mt-5">
-        <img src={RAKSA_BUMI.heroFoto} alt={RAKSA_BUMI.heroAlt} className="h-[clamp(14rem,40vw,26rem)] w-full object-cover" />
-        <div className="absolute inset-0" style={{ background: "linear-gradient(180deg, color-mix(in oklab, var(--na-forest) 70%, transparent), transparent 55%)" }} />
+        <img src={raksaPelajarPoster} alt="Ilustrasi pelajar SMA Garut memilah sampah ke tempat daur ulang, membersihkan halaman sekolah, dan membuat kerajinan dari botol serta kardus bekas" width={1600} height={900} fetchPriority="high" className="aspect-video w-full object-cover" />
         <div className="absolute left-4 top-4 flex items-center gap-2.5">
           <img src={raksaBumiLogo} alt="Logo Raksa Bumi Garut" width={56} height={56} className="h-14 w-14 rounded-2xl object-cover shadow-lg" />
           <div style={{ color: "var(--na-hero-ink)" }}>
@@ -118,6 +119,7 @@ export default function RaksaBumiPage() {
 
       {/* Menu grid */}
       <MenuPaginatedRaksa items={MENU} />
+      <KalenderSampahRaksa />
 
       <div className="mt-7"><KartuPahlawanBumi /></div>
       <RingkasanJadwalRaksa />
