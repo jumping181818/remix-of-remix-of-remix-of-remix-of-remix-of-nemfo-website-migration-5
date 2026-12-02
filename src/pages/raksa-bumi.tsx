@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ArrowUpRight, BookOpen, CalendarDays, Droplets, Footprints, HandHeart, Info, Leaf, Map, MapPin, Recycle, Search, Sprout, Trees, Users, Waves, type LucideIcon } from "lucide-react";
+import { ArrowUpRight, BookOpen, CalendarDays, Droplets, Footprints, HandHeart, Info, Leaf, Map, MapPin, Recycle, Search, Sparkles, Sprout, Trees, Users, Waves, type LucideIcon } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { PembukaRaksa } from "@/components/raksa-bumi/pembuka-raksa";
 import { AppShellRaksa } from "@/components/raksa-bumi/app-shell";
@@ -48,6 +48,13 @@ export default function RaksaBumiPage() {
           <div style={{ color: "var(--na-hero-ink)" }}>
             <h1 className="na-display text-[1.35rem] leading-none">Raksa Bumi</h1>
             <p className="na-mono mt-1 text-[10px] uppercase tracking-[0.3em]" style={{ color: "var(--na-warm)" }}>Garut</p>
+          </div>
+        </div>
+        <div className="absolute inset-x-0 bottom-0 p-4 sm:p-6" style={{ background: "linear-gradient(0deg, color-mix(in oklab, var(--na-forest) 88%, transparent), transparent)" }}>
+          <p className="na-mono text-[9px] uppercase tracking-[0.2em]" style={{ color: "var(--na-warm)" }}>{RAKSA_BUMI.eyebrow}</p>
+          <div className="mt-3 flex flex-wrap gap-2">
+            <Link href="/raksa-bumi/program" className="inline-flex items-center gap-1 whitespace-nowrap rounded-full px-4 py-2 text-xs font-bold" style={{ background: "var(--na-warm)", color: "var(--na-forest)" }}>Mulai aksi <ArrowUpRight className="h-3.5 w-3.5" /></Link>
+            <Link href="/raksa-bumi/jual-sampah" className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border px-4 py-2 text-xs font-bold" style={{ borderColor: "var(--na-warm)", color: "var(--na-hero-ink)" }}><Recycle className="h-3.5 w-3.5" />Jual sampah</Link>
           </div>
         </div>
       </section>
@@ -113,6 +120,35 @@ export default function RaksaBumiPage() {
           </Link>
         ))}
       </nav>
+
+      {/* Sorotan Jual Sampah + AI */}
+      <Link href="/raksa-bumi/jual-sampah" className="rb-card mt-7 grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-3 rounded-3xl p-4">
+        <span className="rb-ikon-bulat"><Sparkles className="h-5 w-5" /></span>
+        <span className="min-w-0">
+          <span className="na-mono block text-[9px] uppercase tracking-[0.15em]" style={{ color: "var(--na-accent)" }}>Baru · Jual Sampah</span>
+          <span className="block text-sm font-bold">Foto sampahmu, AI bantu pilah</span>
+          <span className="block text-xs" style={{ color: "var(--na-muted)" }}>Saran kategori daur ulang & cara menyiapkannya</span>
+        </span>
+        <ArrowUpRight className="h-5 w-5 shrink-0" style={{ color: "var(--na-accent)" }} />
+      </Link>
+
+      {/* Bentang hulu ke hilir */}
+      <section className="mt-7">
+        <div className="flex items-end justify-between px-1">
+          <h2 className="na-display text-lg">Dari hulu sampai hilir</h2>
+          <Link href="/raksa-bumi/peta" className="text-xs font-bold" style={{ color: "var(--na-accent)" }}>Buka peta</Link>
+        </div>
+        <ol className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {RAKSA_BUMI.bentang.map((b, i) => (
+            <li key={b.id} className="rb-card relative rounded-2xl p-4">
+              <span className="na-display absolute right-4 top-3 text-2xl opacity-20">0{i + 1}</span>
+              <p className="na-mono text-[9px] uppercase tracking-[0.15em]" style={{ color: "var(--na-accent)" }}>{b.ketinggian} · {b.wilayah}</p>
+              <p className="mt-1 text-sm font-bold">{b.judul}</p>
+              <p className="mt-1 text-xs leading-relaxed" style={{ color: "var(--na-muted)" }}>{b.aksi}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
 
       {/* Kartu cerita */}
       <section className="rb-cerita relative mt-7 overflow-hidden rounded-3xl p-5">
