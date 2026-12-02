@@ -118,18 +118,18 @@ export default function ProgramPage() {
         path="/program"
       />
       <main className="min-h-screen bg-slate-50/60 pb-24 text-[#17233a]">
-        <section className="text-white" style={{ background: "linear-gradient(145deg, #0F766E 0%, #14B8A6 100%)" }}>
-          <div className="mx-auto max-w-6xl px-4 pb-20 pt-10 sm:px-6 sm:pb-24 sm:pt-14 lg:px-8">
-            <p className="text-[11px] font-black uppercase tracking-[0.22em] text-white/60">Nempo Organizer</p>
-            <h1 className="mt-2 text-3xl font-black leading-tight tracking-[-0.04em] sm:text-4xl lg:text-5xl">Program</h1>
-            <p className="mt-3 max-w-xl text-sm leading-7 text-white/80 sm:text-base">
+        <section className="text-white" style={{ background: "radial-gradient(120% 150% at 12% 0%, #12796F 0%, #0B4F49 52%, #08302E 100%)" }}>
+          <div className="mx-auto max-w-6xl px-4 pb-14 pt-7 sm:px-6 sm:pb-16 sm:pt-9 lg:px-8">
+            <p className="text-[10px] font-black uppercase tracking-[0.22em] text-white/55">Nempo Organizer</p>
+            <h1 className="mt-1.5 text-2xl font-black leading-tight tracking-[-0.03em] sm:text-3xl">Program</h1>
+            <p className="mt-2 max-w-lg text-[13px] leading-6 text-white/75 sm:text-sm">
               Program yang sedang kami siapkan bersama mitra. Proposal lengkap bisa dibuka dengan kata sandi
               dari tim Nempo, dan brand bisa langsung mengajukan kerja sama lewat formulir di bawah.
             </p>
           </div>
         </section>
 
-        <section className="mx-auto -mt-12 max-w-6xl px-4 sm:-mt-14 sm:px-6 lg:px-8">
+        <section className="mx-auto -mt-8 max-w-6xl px-4 sm:-mt-10 sm:px-6 lg:px-8">
           {utama && <KartuProgramUtama p={utama} />}
 
           {lainnya.length > 0 && (

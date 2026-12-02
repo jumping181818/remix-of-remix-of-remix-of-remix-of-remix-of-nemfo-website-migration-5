@@ -46,21 +46,20 @@ export default function RaksaBumiPage() {
       />
       <PembukaRaksa logo={raksaBumiLogo} />
 
-      {/* Kartu sampul bermerek */}
-      <section className="relative -mx-3.5 -mt-3 overflow-hidden rounded-b-[2rem] shadow-xl sm:-mx-6 lg:-mx-10 lg:-mt-5">
-        <img src={raksaPelajarPoster} alt="Ilustrasi pelajar SMA Garut memilah sampah ke tempat daur ulang, membersihkan halaman sekolah, dan membuat kerajinan dari botol serta kardus bekas" width={1600} height={900} fetchPriority="high" className="aspect-video w-full object-cover" />
-        <div className="absolute left-4 top-4 flex items-center gap-2.5">
-          <img src={raksaBumiLogo} alt="Logo Raksa Bumi Garut" width={56} height={56} className="h-14 w-14 rounded-2xl object-cover shadow-lg" />
-          <div style={{ color: "var(--na-hero-ink)" }}>
-            <h1 className="na-display text-[1.35rem] leading-none">Raksa Bumi</h1>
-            <p className="na-mono mt-1 text-[10px] uppercase tracking-[0.3em]" style={{ color: "var(--na-warm)" }}>Garut</p>
+      {/* Sampul bermerek: tinggi terbatas, hijau hanya sapuan lembut di dasar */}
+      <section className="rb-hero">
+        <img src={raksaPelajarPoster} alt="Ilustrasi pelajar SMA Garut memilah sampah ke tempat daur ulang, membersihkan halaman sekolah, dan membuat kerajinan dari botol serta kardus bekas" width={1600} height={900} fetchPriority="high" className="rb-hero-img" />
+        <div className="rb-hero-brand">
+          <img src={raksaBumiLogo} alt="Logo Raksa Bumi Garut" width={56} height={56} className="h-8 w-8 rounded-lg object-cover" />
+          <div>
+            <h1 className="na-display text-sm leading-none" style={{ color: "var(--na-hero-ink)" }}>Raksa Bumi</h1>
+            <p className="na-mono mt-1 text-[9px] uppercase tracking-[0.2em]" style={{ color: "var(--na-warm)" }}>Garut</p>
           </div>
         </div>
-        <div className="absolute inset-x-0 bottom-0 p-4 sm:p-6" style={{ background: "linear-gradient(0deg, color-mix(in oklab, var(--na-forest) 88%, transparent), transparent)" }}>
-          <p className="na-mono text-[9px] uppercase tracking-[0.2em]" style={{ color: "var(--na-warm)" }}>{RAKSA_BUMI.eyebrow}</p>
-          <div className="mt-3 flex flex-wrap gap-2">
-            <Link href="/raksa-bumi/program" className="inline-flex items-center gap-1 whitespace-nowrap rounded-full px-4 py-2 text-xs font-bold" style={{ background: "var(--na-warm)", color: "var(--na-forest)" }}>Mulai aksi <ArrowUpRight className="h-3.5 w-3.5" /></Link>
-            <Link href="/raksa-bumi/jual-sampah" className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border px-4 py-2 text-xs font-bold" style={{ borderColor: "var(--na-warm)", color: "var(--na-hero-ink)" }}><Recycle className="h-3.5 w-3.5" />Jual sampah</Link>
+        <div className="rb-hero-aksi">
+          <div className="flex flex-wrap gap-2">
+            <Link href="/raksa-bumi/program" className="rb-hero-btn rb-hero-btn-isi">Mulai aksi <ArrowUpRight className="h-3.5 w-3.5" /></Link>
+            <Link href="/raksa-bumi/jual-sampah" className="rb-hero-btn rb-hero-btn-kaca"><Recycle className="h-3.5 w-3.5" />Jual sampah</Link>
           </div>
         </div>
       </section>
