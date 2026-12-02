@@ -2496,3 +2496,9 @@ html, body, #root {
 .rb-volunteer-cover-copy { color: var(--na-hero-ink); }
 .rb-volunteer-cover-label { color: var(--na-warm); }
 .rb-volunteer-band { background: var(--na-band); }
+.rb-volunteer-people { color: var(--na-ink); }
+.rb-volunteer-strip { display: grid; grid-auto-flow: column; grid-auto-columns: 104px; gap: 10px; overflow-x: auto; padding: 2px 2px 8px; scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: var(--na-border) transparent; }
+.rb-volunteer-person { display: block; overflow: hidden; scroll-snap-align: start; }
+.rb-volunteer-person p { background: var(--na-surface); }
+.rb-volunteer-person:focus-visible, .rb-volunteer-strip:focus-visible { outline: 2px solid var(--na-accent); outline-offset: 2px; }
+@media (min-width: 640px) { .rb-volunteer-strip { grid-auto-columns: 116px; gap: 12px; } }

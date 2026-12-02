@@ -85,3 +85,5 @@ Migrasi dari GitHub (yuhiiii1212/…nemfo-website-migration-5) ke proyek ini.
 - [x] Raksa: tes Tanya kategori sampah dengan foto nyata
 - [x] Raksa: perbagus footer
 - [x] Pahlawan Bumi: menu relawan, halaman lengkap, foto sementara, dan kartu bermerek Raksa Bumi di kedua beranda; verifikasi ponsel dan komputer.
+
+- [x] Pahlawan Bumi: ganti kartu besar beranda dengan deretan 12 kartu foto dan nama contoh yang ringkas.

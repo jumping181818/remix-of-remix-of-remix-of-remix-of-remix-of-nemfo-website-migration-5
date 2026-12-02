@@ -1,23 +1,27 @@
 import { ArrowUpRight, Camera, Check, HandHeart, Recycle, Sprout } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link } from "@/lib/wouter";
-import { PAHLAWAN_BUMI as P } from "@/data/pahlawan-bumi";
+import { PAHLAWAN_BUMI as P, CONTOH_PAHLAWAN_BUMI } from "@/data/pahlawan-bumi";
 import { raksaBumiProgramWaUrl } from "@/data/raksa-bumi";
 import logo from "@/assets/raksa-bumi-logo.jpg";
 
 export function KartuPahlawanBumi() {
-  return <article data-no-deer className="rb-volunteer-card overflow-hidden rounded-lg">
-    <Link href="/raksa-bumi/pahlawan-bumi" className="group block" aria-label="Kenali Pahlawan Bumi, relawan Raksa Bumi">
-      <div className="relative overflow-hidden">
-        <img src={P.foto} alt={P.fotoAlt} width={1536} height={1024} loading="lazy" className="aspect-[3/2] w-full object-cover motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-[1.025] sm:aspect-[2/1]" />
-        <span className="rb-volunteer-badge absolute left-4 top-4 flex items-center gap-2 rounded-md px-3 py-2 text-xs font-semibold"><img src={logo} alt="" width={28} height={28} className="rounded-sm" />Raksa Bumi Garut</span>
+  return <section data-no-deer className="rb-volunteer-people" aria-label="Pahlawan Bumi">
+    <header className="mb-3 flex items-center justify-between gap-3">
+      <div className="flex min-w-0 items-center gap-2.5">
+        <img src={logo} alt="" width={36} height={36} className="shrink-0 rounded-md" />
+        <div><p className="rb-section-kicker text-[11px]">Relawan Raksa Bumi</p><h2 className="text-lg font-bold">{P.nama}</h2></div>
       </div>
-      <div className="flex items-center gap-4 p-5 sm:p-6">
-        <div className="min-w-0 flex-1"><p className="rb-section-kicker flex items-center gap-1.5"><HandHeart className="h-4 w-4" />Gerakan relawan</p><h2 className="mt-2 text-2xl font-bold">{P.nama}</h2><p className="rb-section-muted mt-2 max-w-2xl text-sm leading-relaxed">{P.ringkas}</p><span className="rb-section-kicker mt-4 inline-flex items-center gap-2">Kenali & ikut bergerak<ArrowUpRight className="h-4 w-4" /></span></div>
-        <span className="rb-ikon-bulat hidden sm:grid"><HandHeart className="h-5 w-5" /></span>
-      </div>
-    </Link>
-  </article>;
+      <Button asChild variant="ghost" size="sm" className="rb-section-kicker shrink-0"><Link href="/raksa-bumi/pahlawan-bumi">Lihat semua<ArrowUpRight className="h-4 w-4" /></Link></Button>
+    </header>
+    <div className="rb-volunteer-strip" tabIndex={0} aria-label="Foto dan nama Pahlawan Bumi">
+      {CONTOH_PAHLAWAN_BUMI.map((orang) => <Link key={orang.nama} href="/raksa-bumi/pahlawan-bumi" className="rb-volunteer-card rb-volunteer-person group rounded-lg" aria-label={`Kenali Pahlawan Bumi — ${orang.nama}`}>
+        <img src={orang.foto} alt={`Potret ilustrasi ${orang.nama}`} width={240} height={320} loading="lazy" className="aspect-[3/4] w-full object-cover motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-[1.03]" />
+        <p className="relative px-2 py-2 text-center text-xs font-semibold">{orang.nama}</p>
+      </Link>)}
+    </div>
+    <p className="rb-section-muted mt-2 text-[11px]">Foto ilustrasi · nama contoh sementara</p>
+  </section>;
 }
 
 export function PahlawanBumi() {
