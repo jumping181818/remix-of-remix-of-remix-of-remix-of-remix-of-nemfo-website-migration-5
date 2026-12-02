@@ -59,6 +59,8 @@ export function BannerGeserRaksa({ logo }: { logo: string }) {
             </article>
           );
         })}
+        <Button variant="ghost" type="button" onClick={() => geser(-1)} aria-label="Slide sebelumnya" className="rb-deck-arrow" data-arah="kiri">‹</Button>
+        <Button variant="ghost" type="button" onClick={() => geser(1)} aria-label="Slide berikutnya" className="rb-deck-arrow" data-arah="kanan">›</Button>
       </div>
       <div className="mt-3 flex items-center justify-center gap-1.5">
         {SLIDES.map((s, n) => (
