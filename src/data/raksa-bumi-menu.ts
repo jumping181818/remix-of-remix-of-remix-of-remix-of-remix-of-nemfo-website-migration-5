@@ -1,4 +1,5 @@
 export const RAKSA_MENU_HALAMAN = {
+  "pahlawan-bumi": { judul: "Pahlawan Bumi", deskripsi: "Jadi relawan Raksa Bumi Garut melalui Pahlawan Bumi. Kenali peran aksi lapangan, pemilahan, edukasi, dan dokumentasi, lalu bergabung lewat WhatsApp." },
   "jual-sampah": { judul: "Jual Sampah", deskripsi: "Raksa Bumi Garut menerima semua sampah yang bisa didaur ulang. Ajukan sesuai jenis, kondisi, dan perkiraan berat melalui WhatsApp." },
   program: { judul: "Program Lingkungan", deskripsi: "Lima pilihan aksi Raksa Bumi Garut untuk hulu, sungai, pesisir, dan ruang publik." },
   peta: { judul: "Bentang Alam Garut", deskripsi: "Kenali wilayah aksi Raksa Bumi Garut, dari kawasan resapan hingga pesisir selatan." },

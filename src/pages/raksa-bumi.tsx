@@ -7,6 +7,7 @@ import { BannerGeserRaksa } from "@/components/raksa-bumi/banner-geser";
 import { RAKSA_BUMI, ZONA_FILTER, filterProgramGarut, raksaBumiConsultUrl, type ZonaGarut } from "@/data/raksa-bumi";
 import { Link, navigate } from "@/lib/wouter";
 import raksaBumiLogo from "@/assets/raksa-bumi-logo.jpg";
+import { KartuPahlawanBumi } from "@/components/raksa-bumi/pahlawan-bumi";
 
 const MENU: { href: string; label: string; Icon: LucideIcon }[] = [
   { href: "/raksa-bumi/raksa-leuweung", label: "Leuweung", Icon: Trees },
@@ -19,6 +20,7 @@ const MENU: { href: string; label: string; Icon: LucideIcon }[] = [
   { href: "/raksa-bumi/peta", label: "Peta", Icon: Map },
   { href: "/raksa-bumi/rancang", label: "Rancang", Icon: Sprout },
   { href: "/raksa-bumi/gabung", label: "Gabung", Icon: HandHeart },
+  { href: "/raksa-bumi/pahlawan-bumi", label: "Pahlawan Bumi", Icon: Users },
   { href: "/raksa-bumi/tentang", label: "Tentang", Icon: Info },
 ];
 
@@ -120,6 +122,8 @@ export default function RaksaBumiPage() {
           </Link>
         ))}
       </nav>
+
+      <div className="mt-7"><KartuPahlawanBumi /></div>
 
       {/* Sorotan Jual Sampah + AI */}
       <Link href="/raksa-bumi/jual-sampah" className="rb-card mt-7 grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-3 rounded-3xl p-4">

@@ -2487,3 +2487,12 @@ html, body, #root {
 .rb-app, .rb-app .na-display, .rb-app .na-mono, .rb-app input, .rb-app textarea, .rb-app select, .rb-app button { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
 .rb-app .na-display { font-weight: 700; letter-spacing: 0; }
 .rb-app .na-mono { font-weight: 600; letter-spacing: .02em !important; text-transform: none; }
+
+/* Pahlawan Bumi shares the Raksa palette on both home pages. */
+.rb-volunteer-home { background: transparent; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+.rb-volunteer-card { background: var(--na-surface); color: var(--na-ink); border: 1px solid var(--na-border); box-shadow: 0 12px 28px -20px color-mix(in oklab, var(--na-forest) 60%, transparent); }
+.rb-volunteer-badge { background: var(--na-forest); color: var(--na-forest-ink); }
+.rb-volunteer-cover { background: var(--na-forest); }
+.rb-volunteer-cover-copy { color: var(--na-hero-ink); }
+.rb-volunteer-cover-label { color: var(--na-warm); }
+.rb-volunteer-band { background: var(--na-band); }

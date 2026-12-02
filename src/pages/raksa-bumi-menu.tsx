@@ -10,6 +10,7 @@ import { RAKSA_BUMI, ZONA_FILTER, filterProgramGarut, raksaBumiConsultUrl, type 
 import { cariHalamanRaksa } from "@/data/raksa-bumi-menu";
 import logo from "@/assets/raksa-bumi-logo.jpg";
 import { JualSampahRaksa } from "@/components/raksa-bumi/jual-sampah";
+import { PahlawanBumi } from "@/components/raksa-bumi/pahlawan-bumi";
 
 export default function RaksaBumiMenuPage({ halaman }: { halaman: string }) {
   const [zona, setZona] = useState<ZonaGarut>("semua");
@@ -24,6 +25,7 @@ export default function RaksaBumiMenuPage({ halaman }: { halaman: string }) {
       </header>
       <KepalaHalaman judul={info.judul} label="Raksa Bumi Garut" />
       {halaman === "jual-sampah" && <JualSampahRaksa />}
+      {halaman === "pahlawan-bumi" && <PahlawanBumi />}
 
       {halaman === "program" && <main>
         <div className="mb-5 flex flex-wrap gap-2" aria-label="Wilayah program">

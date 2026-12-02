@@ -7,6 +7,7 @@ import logo from "@/assets/raksa-bumi-logo.jpg";
 const KOLOM = [
   { judul: "Program", tautan: RAKSA_BUMI.program.map((p) => ({ href: `/raksa-bumi/${p.id}`, label: p.namaSunda })) },
   { judul: "Ikut Bergerak", tautan: [
+    { href: "/raksa-bumi/pahlawan-bumi", label: "Pahlawan Bumi" },
     { href: "/raksa-bumi/jual-sampah", label: "Jual Sampah" },
     { href: "/raksa-bumi/rancang", label: "Rancang Aksi" },
     { href: "/raksa-bumi/peta", label: "Peta Bentang Alam" },

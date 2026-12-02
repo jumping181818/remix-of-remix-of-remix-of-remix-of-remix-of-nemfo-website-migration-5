@@ -28,6 +28,7 @@ import kalaMudaHeroImage from "@/assets/94d218d05080a6554bc7214283cb8a88_1789408
 import digitalGrowthBannerImage from "@/assets/nempo-team-banner.jpg";
 import posterCarouselLomba from "@/assets/lomba/poster-carousel-lomba.webp";
 import posterCarouselPasarSeni from "@/assets/lomba/poster-carousel-pasar-seni.webp";
+import { KartuPahlawanBumi } from "@/components/raksa-bumi/pahlawan-bumi";
 
 type HeroBanner = {
   id: number;
@@ -947,6 +948,7 @@ export default function Home() {
         .home-section-momen-digital { order: 45; }
         .home-section-service-promos { order: 20; }
         .home-section-jeep { order: 21; }
+        .home-section-raksa { order: 22; }
         .home-section-facts { order: 11; }
         .home-section-upcoming { order: 12; }
         .home-section-partnership { order: 90; }
@@ -1108,6 +1110,10 @@ export default function Home() {
         {/* ── Wisata Jeep ── */}
         <section className="home-section-jeep">
           <JeepHomeShowcase />
+        </section>
+
+        <section className="home-section-raksa na-page rb-volunteer-home" aria-label="Relawan Raksa Bumi">
+          <KartuPahlawanBumi />
         </section>
 
         {/* ── Kuliner Populer ── */}
