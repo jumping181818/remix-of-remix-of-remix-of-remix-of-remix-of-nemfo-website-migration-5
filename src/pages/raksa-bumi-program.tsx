@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowUpRight, Check, MapPin } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Check, MapPin, Sprout } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { Link, useLocation } from "@/lib/wouter";
 import { AppShellRaksa } from "@/components/raksa-bumi/app-shell";
