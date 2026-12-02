@@ -31,7 +31,7 @@ use the editor.
 
 ## Architecture rules
 - The Raksa household waste calendar uses a browser-safe weekly sorting routine and UTC calendar math with a Jakarta-local today marker, never official collection claims; why: one tested source keeps dates, category icons, and preparation consistent.
-- Deer rendering is gated by a tested browser-safe path helper at the Nempo app shell; why: excluded program and Raksa paths never mount the animation, including on navigation.
+- Deer rendering is gated by a tested browser-safe path helper at the Nempo app shell; why: excluded program, Raksa, Garut Beans, and GGS paths never mount the animation, including on navigation.
 - Raksa home icon navigation uses a scroll-snap paginated component and a tested browser-safe page splitter; why: menu overflow stays accessible by swipe and page indicators without adding rows.
 - Raksa activity agendas share browser-safe data between home and the schedule leaf page; draft dates and locations use an explicit unconfirmed status independent of date presence, and inquiries use the existing WhatsApp contact; why: owner-requested proposed schedules must never imply confirmed events.
 - Raksa waste-sale inquiries use a browser-safe validated multi-item helper and the existing consultation WhatsApp, without database persistence or invented rates; why: visitors can submit sorted materials while acceptance and pricing remain subject to team confirmation.
