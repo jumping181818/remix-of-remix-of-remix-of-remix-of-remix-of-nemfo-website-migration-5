@@ -2,6 +2,7 @@ import { useState, type FormEvent } from "react";
 import { ArrowUpRight, Check, Plus, Recycle, Scale, Trash2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { KATALOG_SAMPAH, LANGKAH_JUAL_SAMPAH, tambahJenisKeItems, SARAN_JENIS_SAMPAH, pengajuanSampahWaUrl, totalBeratSampah, validasiPengajuanSampah, type ItemSampah } from "@/data/raksa-jual-sampah";
+import { SaranAiSampah } from "@/components/raksa-bumi/saran-ai";
 import logo from "@/assets/raksa-bumi-logo.jpg";
 
 const itemBaru = (): ItemSampah => ({ jenis: "", berat: "", kondisi: "Sudah dipilah" });
@@ -31,6 +32,7 @@ export function JualSampahRaksa() {
       <img src={logo} width={72} height={72} className="h-16 w-16 shrink-0 rounded-lg object-cover" alt="Raksa Bumi Garut" />
       <div><p className="rb-section-kicker flex items-center gap-2"><Recycle className="h-4 w-4" /> Semua jenis daur ulang</p><p className="mt-2 text-sm leading-relaxed">Raksa Bumi menerima semua sampah yang bisa didaur ulang.</p></div>
     </div>
+    <SaranAiSampah onPakai={(k) => { setItems((prev) => prev.some((i) => i.jenis === k) ? prev : tambahJenisKeItems(prev, k)); setReview(false); }} />
     <section aria-labelledby="rb-katalog" className="mb-8">
       <h2 id="rb-katalog" className="na-display text-lg">Jenis sampah yang diterima</h2>
       <p className="rb-section-muted mt-1 text-xs">Ketuk jenis untuk menambahkannya ke formulir. Bahan daur ulang lain tetap boleh diajukan.</p>
