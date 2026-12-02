@@ -126,7 +126,7 @@ export default function RaksaBumiPage() {
         <span className="rb-ikon-bulat"><Sparkles className="h-5 w-5" /></span>
         <span className="min-w-0">
           <span className="na-mono block text-[9px] uppercase tracking-[0.15em]" style={{ color: "var(--na-accent)" }}>Baru · Jual Sampah</span>
-          <span className="block text-sm font-bold">Foto sampahmu, AI bantu pilah</span>
+          <span className="block text-sm font-bold">Foto sampahmu, kami bantu pilah</span>
           <span className="block text-xs" style={{ color: "var(--na-muted)" }}>Saran kategori daur ulang & cara menyiapkannya</span>
         </span>
         <ArrowUpRight className="h-5 w-5 shrink-0" style={{ color: "var(--na-accent)" }} />

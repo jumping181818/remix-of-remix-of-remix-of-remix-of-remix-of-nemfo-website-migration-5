@@ -32,7 +32,7 @@ export function SaranAiSampah({ onPakai }: { onPakai: (kategori: string) => void
   }
   return <section aria-labelledby="rb-saran-ai" className="rb-card mb-8 rounded-lg p-5">
     <h2 id="rb-saran-ai" className="na-display flex items-center gap-2 text-lg"><Sparkles className="h-5 w-5" />Tanya kategori sampah</h2>
-    <p className="rb-section-muted mt-1 text-xs">Unggah foto atau jelaskan sampahmu. AI menyarankan kategori daur ulang dan cara menyiapkannya.</p>
+    <p className="rb-section-muted mt-1 text-xs">Unggah foto atau jelaskan sampahmu. Dapatkan saran kategori daur ulang dan cara menyiapkannya.</p>
     <div className="mt-4 grid gap-3 sm:grid-cols-[minmax(0,1fr)_auto]">
       <label className="rb-sale-label">Penjelasan sampah<textarea rows={2} maxLength={1000} value={deskripsi} onChange={(e) => setDeskripsi(e.target.value)} placeholder="Contoh: botol minyak goreng bekas, masih ada sisa minyak" /></label>
       <div className="flex items-end gap-2">
@@ -49,7 +49,7 @@ export function SaranAiSampah({ onPakai }: { onPakai: (kategori: string) => void
       <p className="rb-section-muted mt-2 text-sm leading-relaxed">{saran.alasan}</p>
       {saran.langkah.length > 0 && <><p className="mt-4 text-sm font-bold">Langkah persiapan</p><ol className="mt-2 list-decimal space-y-1 pl-5 text-sm">{saran.langkah.map((l) => <li key={l}>{l}</li>)}</ol></>}
       {saran.catatan && <p className="rb-section-muted mt-3 text-xs">{saran.catatan}</p>}
-      <p className="rb-section-muted mt-3 text-xs">Saran AI bisa keliru; tim tetap memeriksa saat penyerahan.</p>
+      <p className="rb-section-muted mt-3 text-xs">Saran otomatis bisa keliru; tim tetap memeriksa saat penyerahan.</p>
       {saran.bisaDidaurUlang && <Button type="button" variant="outline" className="mt-4" onClick={() => onPakai(saran.kategori)}><Plus />Tambahkan ke formulir</Button>}
     </div>}
   </section>;
