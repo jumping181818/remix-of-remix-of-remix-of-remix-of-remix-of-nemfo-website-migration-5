@@ -4,16 +4,16 @@ export type JenisKegiatanRaksa = "Bersih lingkungan" | "Tanam & rawat" | "Edukas
 export type KegiatanRaksa = {
   id: string; judul: string; jenis: JenisKegiatanRaksa; foto: string;
   ringkas: string; lokasi: string; tanggal: string | null; waktu: string | null;
-  bawa: string[];
+  status: "rencana" | "terkonfirmasi"; bawa: string[];
 };
 
-// Proposed activities, not confirmed bookings; dates stay empty until supplied by the owner.
+// Owner-requested draft agenda; proposed dates and areas are not confirmed bookings.
 export const JADWAL_RAKSA: KegiatanRaksa[] = [
-  { id: "bersih-sungai", judul: "Bergerak untuk sungai bersih", jenis: "Bersih lingkungan", foto: "/media/raksa-bumi/aksi-sungai-bersih.webp", ringkas: "Pungut sampah di bantaran, pilah hasilnya, dan jaga aliran air bersama warga.", lokasi: "Bantaran sungai di Garut · titik kumpul menyusul", tanggal: null, waktu: null, bawa: ["Botol minum isi ulang", "Alas kaki tertutup", "Sarung tangan"] },
-  { id: "bersih-pantai", judul: "Sisir pantai, jaga pesisir", jenis: "Bersih lingkungan", foto: "/media/raksa-bumi/aksi-pantai-selatan.webp", ringkas: "Aksi bersih pesisir dan pemilahan sampah bersama relawan serta warga pantai.", lokasi: "Pesisir selatan Garut · lokasi menyusul", tanggal: null, waktu: null, bawa: ["Topi", "Botol minum isi ulang", "Alas kaki yang sesuai"] },
-  { id: "tanam-pohon", judul: "Tanam hari ini, rawat bersama", jenis: "Tanam & rawat", foto: "/media/raksa-bumi/aksi-tanam-pohon.webp", ringkas: "Menanam dan merawat bibit dengan arahan tim, sesuai kebutuhan kawasan resapan.", lokasi: "Kawasan hulu Garut · lokasi menyusul", tanggal: null, waktu: null, bawa: ["Pakaian lapangan", "Alas kaki tertutup", "Botol minum isi ulang"] },
-  { id: "kelas-pilah", judul: "Kelas pilah sampah warga", jenis: "Edukasi", foto: "/media/raksa-bumi/aksi-sungai-bersih.webp", ringkas: "Kenali sampah organik, bahan daur ulang, dan residu lewat praktik sederhana.", lokasi: "Ruang komunitas di Garut · tempat menyusul", tanggal: null, waktu: null, bawa: ["Catatan kecil", "Botol minum isi ulang"] },
-  { id: "temu-relawan", judul: "Temu Pahlawan Bumi", jenis: "Event", foto: "/media/raksa-bumi/aksi-tanam-pohon.webp", ringkas: "Kenalan dengan relawan, berbagi ide, dan menyusun pergerakan lingkungan berikutnya.", lokasi: "Garut · tempat pertemuan menyusul", tanggal: null, waktu: null, bawa: ["Ide kegiatan", "Botol minum isi ulang"] },
+  { id: "bersih-sungai", judul: "Bergerak untuk sungai bersih", jenis: "Bersih lingkungan", foto: "/media/raksa-bumi/aksi-sungai-bersih.webp", ringkas: "Awali dengan pengarahan keselamatan, pungut sampah di bantaran yang aman, lalu pilah hasilnya bersama warga. Tidak masuk ke aliran sungai.", lokasi: "Usulan: bantaran Cimanuk, Garut Kota · titik aman menunggu survei tim", tanggal: "2026-12-06", waktu: "07.00–10.00 WIB", status: "rencana", bawa: ["Botol minum isi ulang", "Alas kaki tertutup", "Sarung tangan"] },
+  { id: "kelas-pilah", judul: "Kelas pilah sampah warga", jenis: "Edukasi", foto: "/media/raksa-bumi/aksi-sungai-bersih.webp", ringkas: "Praktik memisahkan organik, bahan daur ulang, dan residu; belajar membersihkan kemasan dan menyiapkan sampah untuk disetor.", lokasi: "Usulan: ruang komunitas di Garut Kota · tempat menunggu persetujuan", tanggal: "2026-12-12", waktu: "09.00–11.00 WIB", status: "rencana", bawa: ["Catatan kecil", "Contoh kemasan bersih dan kering", "Botol minum isi ulang"] },
+  { id: "tanam-pohon", judul: "Tanam hari ini, rawat bersama", jenis: "Tanam & rawat", foto: "/media/raksa-bumi/aksi-tanam-pohon.webp", ringkas: "Kenali bibit yang sesuai, tanam dengan arahan tim, dan susun giliran perawatan. Jenis bibit serta lahan mengikuti izin dan hasil survei.", lokasi: "Usulan: kawasan resapan Samarang · lahan menunggu izin pengelola", tanggal: "2026-12-13", waktu: "07.30–10.30 WIB", status: "rencana", bawa: ["Pakaian lapangan", "Alas kaki tertutup", "Botol minum isi ulang"] },
+  { id: "bersih-pantai", judul: "Sisir pantai, jaga pesisir", jenis: "Bersih lingkungan", foto: "/media/raksa-bumi/aksi-pantai-selatan.webp", ringkas: "Sisir sampah di zona pantai yang aman, pilah bahan daur ulang, dan kumpulkan residu sesuai arahan tim. Aksi menyesuaikan cuaca dan kondisi ombak.", lokasi: "Usulan: Pantai Santolo, Cikelet · titik kumpul menunggu koordinasi", tanggal: "2026-12-19", waktu: "07.00–10.00 WIB", status: "rencana", bawa: ["Topi", "Botol minum isi ulang", "Alas kaki yang sesuai"] },
+  { id: "temu-relawan", judul: "Temu Pahlawan Bumi", jenis: "Event", foto: "/media/raksa-bumi/aksi-tanam-pohon.webp", ringkas: "Kenalan dengan relawan, berbagi cerita aksi Desember, dan menyusun ide pergerakan berikutnya. Ada obrolan peran relawan dan rencana kerja bersama.", lokasi: "Usulan: ruang komunitas di Garut Kota · tempat menunggu persetujuan", tanggal: "2026-12-20", waktu: "15.30–17.00 WIB", status: "rencana", bawa: ["Ide kegiatan", "Botol minum isi ulang"] },
 ];
 
 export const FILTER_JADWAL = ["Semua", "Bersih lingkungan", "Tanam & rawat", "Edukasi", "Event"] as const;
@@ -26,5 +26,5 @@ export function tanggalKegiatanRaksa(k: KegiatanRaksa) {
   return new Intl.DateTimeFormat("id-ID", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Jakarta" }).format(new Date(`${k.tanggal}T12:00:00+07:00`));
 }
 export function jadwalRaksaWaUrl(k: KegiatanRaksa) {
-  return `${NEMPO_WA_URL}?text=${encodeURIComponent(`Halo Raksa Bumi, saya ingin mendapat kabar kegiatan ${k.judul}. Mohon informasi tanggal, jam, titik kumpul, dan cara ikut. Terima kasih.`)}`;
+  return `${NEMPO_WA_URL}?text=${encodeURIComponent(`Halo Raksa Bumi, saya tertarik ikut ${k.judul}. ${k.status === "rencana" ? "Saya melihat usulan" : "Saya melihat jadwal"} ${tanggalKegiatanRaksa(k)}, ${k.waktu ?? "jam menyusul"}. ${k.lokasi}. Mohon konfirmasi pelaksanaan, titik kumpul, dan cara ikut. Terima kasih.`)}`;
 }

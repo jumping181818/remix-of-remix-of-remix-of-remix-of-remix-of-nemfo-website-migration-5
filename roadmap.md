@@ -89,3 +89,4 @@ Migrasi dari GitHub (yuhiiii1212/…nemfo-website-migration-5) ke proyek ini.
 - [x] Pahlawan Bumi: ganti kartu besar beranda dengan deretan 12 kartu foto dan nama contoh yang ringkas.
 
 - [x] Raksa Bumi: menu jadwal kegiatan, ringkasan beranda, filter aksi bersih/event, dan rencana tanpa tanggal rekaan; diuji di ponsel dan komputer.
+- [x] Susunkan usulan agenda Desember beserta tanggal, jam, wilayah, dan persiapan; tandai belum terkonfirmasi di beranda, jadwal, dan pesan WhatsApp.
