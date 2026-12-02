@@ -2446,15 +2446,18 @@ html, body, #root {
 .rb-banner-description { color: var(--na-hero-muted); font-size: 12px; line-height: 1.45; margin-top: .4rem; }
 .rb-banner-link { margin-top: .75rem; font-size: 11px; padding: .5rem .85rem; border-radius: 999px; }
 @media (min-width: 768px) {
-  .rb-deck { aspect-ratio: 100 / 29; perspective: 1400px; }
-  .rb-deck-card { width: 46%; backface-visibility: hidden; transform-origin: center; border-radius: 22px; }
-  .rb-deck-card[data-pos="tengah"] { transform: translate(-50%, -50%) scale(1.02); box-shadow: 0 18px 44px -20px rgba(15, 42, 30, .6); }
-  .rb-deck-card[data-pos="kiri"], .rb-deck-card[data-pos="kanan"] { visibility: visible; z-index: 1; opacity: .5; filter: saturate(.7); pointer-events: auto; }
-  .rb-deck-card[data-pos="kiri"] { transform: translate(-100%, -50%) rotateY(10deg); }
-  .rb-deck-card[data-pos="kanan"] { transform: translate(0%, -50%) rotateY(-10deg); }
+  /* Three equal cards side by side: 3 x 32% + 2 x 2% gap, never overlapping. */
+  .rb-deck { aspect-ratio: 100 / 24; overflow: hidden; }
+  .rb-deck-card { width: 32%; aspect-ratio: 4 / 3; border-radius: 22px; }
+  .rb-deck-card[data-pos="tengah"] { transform: translate(-50%, -50%); }
+  .rb-deck-card[data-pos="kiri"], .rb-deck-card[data-pos="kanan"] { visibility: visible; z-index: 1; opacity: .6; filter: saturate(.75); pointer-events: auto; }
+  .rb-deck-card[data-pos="kiri"] { transform: translate(-156.25%, -50%); }
+  .rb-deck-card[data-pos="kanan"] { transform: translate(56.25%, -50%); }
+  .rb-deck-card[data-pos="sembunyi"] { transform: translate(-50%, -50%); }
   .rb-banner-heading { font-size: 22px; }
 }
-@media (min-width: 1280px) { .rb-banner-heading { font-size: 26px; } }
+@media (min-width: 768px) and (max-width: 1023px) { .rb-banner-heading { font-size: 16px; margin-top: .3rem; } .rb-banner-description { display: none; } .rb-banner-link { margin-top: .5rem; } }
+@media (min-width: 1280px) { .rb-banner-heading { font-size: 24px; } }
 @media (max-width: 380px) { .rb-banner-heading { font-size: 17px; } .rb-banner-description { display: none; } }
 .rb-ctrl-terang { color: var(--na-forest); border-color: var(--na-border); background: var(--na-surface); }
 .rb-dot-terang { background: color-mix(in oklab, var(--na-forest) 25%, transparent); }
