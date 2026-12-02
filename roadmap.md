@@ -79,4 +79,4 @@ Migrasi dari GitHub (yuhiiii1212/…nemfo-website-migration-5) ke proyek ini.
 - [x] Pulihkan logo loading Raksa Bumi (`src/assets/raksa-bumi-logo.jpg`) dan tanamkan langsung di dalam web
 - [x] Tanamkan semua konten situs ke dalam web (slide beranda, mitra, portofolio acara, isi halaman, penawaran klien, dan fallback `/api/events`) agar tetap tampil setelah di-remix
 
-- [ ] Raksa Bumi: pastikan setiap menu punya isi saat dibuka (tidak ada menu kosong)
+- [x] Raksa Bumi: setiap menu punya isi; Jual Sampah punya daftar jenis yang bisa diketuk

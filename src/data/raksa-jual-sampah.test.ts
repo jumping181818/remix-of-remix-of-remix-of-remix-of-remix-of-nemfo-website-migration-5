@@ -34,3 +34,12 @@ describe("Pengajuan sampah Raksa", () => {
     expect(pengajuanSampahWaUrl({ ...data, lokasi: " " })).toBeNull();
   });
 });
+import { tambahJenisKeItems as tambah } from "./raksa-jual-sampah";
+describe("tambahJenisKeItems", () => {
+  it("mengisi baris kosong dulu, lalu menambah baris baru", () => {
+    const a = tambah([{ jenis: "", berat: "", kondisi: "Sudah dipilah" }], "Logam");
+    expect(a).toHaveLength(1);
+    expect(a[0]!.jenis).toBe("Logam");
+    expect(tambah(a, "Kaca")).toHaveLength(2);
+  });
+});

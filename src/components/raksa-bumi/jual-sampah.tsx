@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from "react";
 import { ArrowUpRight, Check, Plus, Recycle, Scale, Trash2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { SARAN_JENIS_SAMPAH, pengajuanSampahWaUrl, totalBeratSampah, validasiPengajuanSampah, type ItemSampah } from "@/data/raksa-jual-sampah";
+import { KATALOG_SAMPAH, LANGKAH_JUAL_SAMPAH, tambahJenisKeItems, SARAN_JENIS_SAMPAH, pengajuanSampahWaUrl, totalBeratSampah, validasiPengajuanSampah, type ItemSampah } from "@/data/raksa-jual-sampah";
 import logo from "@/assets/raksa-bumi-logo.jpg";
 
 const itemBaru = (): ItemSampah => ({ jenis: "", berat: "", kondisi: "Sudah dipilah" });
@@ -31,6 +31,19 @@ export function JualSampahRaksa() {
       <img src={logo} width={72} height={72} className="h-16 w-16 shrink-0 rounded-lg object-cover" alt="Raksa Bumi Garut" />
       <div><p className="rb-section-kicker flex items-center gap-2"><Recycle className="h-4 w-4" /> Semua jenis daur ulang</p><p className="mt-2 text-sm leading-relaxed">Raksa Bumi menerima semua sampah yang bisa didaur ulang.</p></div>
     </div>
+    <section aria-labelledby="rb-katalog" className="mb-8">
+      <h2 id="rb-katalog" className="na-display text-lg">Jenis sampah yang diterima</h2>
+      <p className="rb-section-muted mt-1 text-xs">Ketuk jenis untuk menambahkannya ke formulir. Bahan daur ulang lain tetap boleh diajukan.</p>
+      <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {KATALOG_SAMPAH.map((k) => { const dipilih = items.some((item) => item.jenis === k.jenis); return <button key={k.jenis} type="button" aria-pressed={dipilih} onClick={() => { if (!dipilih) { setItems((prev) => tambahJenisKeItems(prev, k.jenis)); setReview(false); } }} className="rb-card rounded-lg p-4 text-left transition-transform active:scale-[.98] aria-pressed:ring-2 aria-pressed:ring-current">
+          <span className="flex items-center justify-between gap-2 font-bold">{k.jenis}{dipilih ? <Check className="h-4 w-4 shrink-0" /> : <Plus className="h-4 w-4 shrink-0" />}</span>
+          <span className="rb-section-muted mt-1 block text-xs leading-relaxed">{k.contoh}</span>
+        </button>; })}
+      </div>
+      <ol className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {LANGKAH_JUAL_SAMPAH.map((l, i) => <li key={l.judul} className="border-l-2 pl-3"><p className="rb-section-kicker text-xs">Langkah {i + 1}</p><p className="mt-1 text-sm font-bold">{l.judul}</p><p className="rb-section-muted mt-1 text-xs leading-relaxed">{l.isi}</p></li>)}
+      </ol>
+    </section>
     <form onSubmit={periksa} className="grid gap-8 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
       <div className="min-w-0">
         <h2 className="na-display text-lg">Sampah yang ingin dijual</h2>
