@@ -19,11 +19,11 @@ export default function RaksaBumiMenuPage({ halaman }: { halaman: string }) {
   return (
     <AppShellRaksa>
       <SEO title={`${info.judul} — Raksa Bumi Garut`} description={info.deskripsi} path={`/raksa-bumi/${halaman}`} />
-      <header className="rb-section-header">
+      <header data-no-deer={halaman === "pahlawan-bumi" ? true : undefined} className="rb-section-header">
         <Button asChild variant="ghost" size="icon"><Link href="/raksa-bumi" aria-label="Kembali ke beranda Raksa Bumi"><ArrowLeft /></Link></Button>
         <Link href="/raksa-bumi" className="flex items-center gap-2 text-sm font-bold"><img src={logo} width={36} height={36} className="rounded-md" alt="Logo Raksa Bumi Garut" />Raksa Bumi Garut</Link>
       </header>
-      <KepalaHalaman judul={info.judul} label="Raksa Bumi Garut" />
+      <div data-no-deer={halaman === "pahlawan-bumi" ? true : undefined}><KepalaHalaman judul={info.judul} label="Raksa Bumi Garut" /></div>
       {halaman === "jual-sampah" && <JualSampahRaksa />}
       {halaman === "pahlawan-bumi" && <PahlawanBumi />}
 
