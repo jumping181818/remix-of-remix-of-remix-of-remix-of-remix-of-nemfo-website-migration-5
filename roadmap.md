@@ -73,3 +73,7 @@ Migrasi dari GitHub (yuhiiii1212/…nemfo-website-migration-5) ke proyek ini.
 - [x] Raksa Bumi: verifikasi carousel 6 kartu rasio 16:9 dan batas kartu samping di lima ukuran layar (360–1920 px).
 - [x] Raksa Bumi: menu grid 6 sebaris; halaman Program, Peta, Rancang, Gabung, serta Tentang lengkap dan terbuka.
 - [x] Raksa Bumi: menu bawah konsisten pada detail program; seluruh sepuluh menu, filter program, peta, dan rencana WhatsApp diuji.
+
+## Konten ikut saat di-remix (Des 2026)
+- [ ] Pulihkan 14 media yang masih menunjuk penyimpanan proyek lama (termasuk logo loading Raksa Bumi)
+- [ ] Tanamkan semua konten ke dalam web agar tidak hilang saat di-remix
