@@ -23,7 +23,7 @@ export default function SlideHeader() {
 
       {/* Right: branding */}
       <p className="font-psg-body text-psg-accent/60" style={{ fontSize: '1cqw', letterSpacing: '0.08em' }}>
-        Nempo Garut
+        Nempo × Kala Muda
       </p>
     </div>
   );

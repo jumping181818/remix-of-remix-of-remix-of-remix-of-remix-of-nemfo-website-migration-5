@@ -264,7 +264,7 @@ export default function Slide18TargetDampak() {
           </h2>
         </div>
 
-        {/* Right: Nempo Garut */}
+        {/* Right: Nempo × Kala Muda */}
         <div style={{
           textAlign:'right',
           opacity: go ? 1 : 0,
@@ -272,7 +272,7 @@ export default function Slide18TargetDampak() {
         }}>
           <p className="nempo-text18" style={{
             fontFamily:'var(--font-display,serif)', fontWeight:700, fontSize:'2cqw',
-          }}>Nempo Garut</p>
+          }}>Nempo × Kala Muda</p>
           <p style={{
             fontFamily:'var(--font-body,sans-serif)',
             color:'rgba(154,122,90,0.75)', fontSize:'1.2cqw',

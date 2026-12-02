@@ -343,7 +343,7 @@ export default function Slide01Cover() {
             fontFamily:'var(--font-display,serif)', fontStyle:'italic',
             color:'#D4A017', fontSize:'2.2cqw',
           }}>
-            Dipersembahkan Nempo Garut
+            Dipersembahkan Nempo × Kala Muda
           </p>
           <div style={{
             width:'6cqw', height:'0.18cqh', background:'#D4A017',

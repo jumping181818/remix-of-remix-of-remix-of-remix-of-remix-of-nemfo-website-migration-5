@@ -19,7 +19,7 @@ const points = [
   {
     no: '03',
     Icon: Handshake,
-    text: 'Nempo Garut membuka kesempatan bagi brand menjadi mitra utama festival',
+    text: 'Nempo × Kala Muda membuka kesempatan bagi brand menjadi mitra utama festival',
   },
   {
     no: '04',

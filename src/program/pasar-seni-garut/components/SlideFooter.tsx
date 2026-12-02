@@ -21,7 +21,7 @@ export default function SlideFooter({ slide, total = 38 }: SlideFooterProps) {
     >
       {/* Left: branding */}
       <p className="font-psg-body text-psg-text/45" style={{ fontSize: '1cqw', letterSpacing: '0.08em' }}>
-        Nempo Garut
+        Nempo × Kala Muda
       </p>
 
       {/* Center: thin gold line */}

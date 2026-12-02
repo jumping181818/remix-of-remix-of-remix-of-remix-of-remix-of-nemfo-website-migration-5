@@ -26,3 +26,4 @@
 - Beranda slides: admin edits via `banners.builtin_key` (`src/lib/home-banner-sync.ts`); why: keep bundled media.
 - `src/data/*.ts` page text is admin-editable via `page_content` (`/admin/isi-halaman`); overrides only replace same-type leaves (`src/lib/page-content.ts`); why: one admin, no per-page rewrites.
 - Tour and Travel is a consultation service page with a browser-safe editable content module, a NempoShell leaf route, and a CMS site-menu entry; it does not restore the retired tourism portal or implement booking/checkout; why: travel inquiries use the existing official contact without inventing confirmed packages.
+- Locked proposal screens (`/program/<slug>`) carry `data-no-deer` on their outer container and show the program's brand label as a pill; why: the globally mounted scroll deer otherwise perches on the page title and crosses over the brand text.

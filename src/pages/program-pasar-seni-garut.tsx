@@ -59,7 +59,7 @@ export default function ProgramPasarSeniPage() {
     <Layout minimalChrome hideBottomNav>
       <SEO
         title={program.judul}
-        description="Proposal kolaborasi Pasar Seni Garut 2026 — Nempo Garut. Dibuka dengan kata sandi."
+        description="Proposal kolaborasi Pasar Seni Garut 2026 — Nempo × Kala Muda. Dibuka dengan kata sandi."
         path="/program/pasar-seni-garut"
         image={program.sampul}
         noIndex
@@ -67,7 +67,7 @@ export default function ProgramPasarSeniPage() {
       {terbuka ? (
         <PasarSeniDeckLoader onKunci={kunci} />
       ) : (
-        <div className="psg-deck relative -mb-20 min-h-[100dvh] overflow-hidden lg:mb-0">
+        <div className="psg-deck relative -mb-20 min-h-[100dvh] overflow-hidden lg:mb-0" data-no-deer>
           <img src={program.sampul} alt="" className="absolute inset-0 h-full w-full object-cover opacity-35" />
           <div className="absolute inset-0 bg-gradient-to-b from-psg-bg/70 via-psg-bg/85 to-psg-bg" />
           <div className="relative mx-auto flex min-h-[100dvh] max-w-5xl flex-col px-5 py-6 sm:px-8">
@@ -75,8 +75,8 @@ export default function ProgramPasarSeniPage() {
               <ChevronLeft className="h-4 w-4" /> Program
             </Link>
             <div className="grid flex-1 items-center gap-10 py-10 md:grid-cols-[1.2fr_1fr]">
-              <div>
-                <p className="text-[11px] font-semibold uppercase tracking-[0.25em] text-psg-accent">{program.mitra}</p>
+              <div className="relative z-[35]">
+                <p className="inline-flex w-fit items-center rounded-full border border-psg-accent/25 bg-psg-bg/75 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.25em] text-psg-accent">{program.mitra}</p>
                 <h1 className="mt-3 font-psg-display text-4xl font-black leading-tight text-psg-text sm:text-5xl">{program.judul}</h1>
                 <p className="mt-2 font-psg-display text-lg italic text-psg-accent/90">{program.tagline}</p>
                 <p className="mt-5 max-w-xl text-sm leading-7 text-psg-text/75 sm:text-base">{program.ringkas}</p>
