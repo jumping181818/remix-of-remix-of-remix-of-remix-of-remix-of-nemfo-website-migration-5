@@ -92,3 +92,4 @@ Migrasi dari GitHub (yuhiiii1212/…nemfo-website-migration-5) ke proyek ini.
 - [x] Susunkan usulan agenda Desember beserta tanggal, jam, wilayah, dan persiapan; tandai belum terkonfirmasi di beranda, jadwal, dan pesan WhatsApp.
 - [x] Menu Raksa: lima menu per baris, dua baris per slide, sisanya di slide berikutnya dengan geser dan panah.
 - [x] Hapus panah menu Raksa dan kecilkan ikon serta jarak dua baris di HP; pertahankan geser dan titik halaman.
+- [x] Lengkapi Tanya kategori: foto unggahan, saran kategori dan persiapan jelas melalui AI Gateway; foto nyata tanpa penjelasan menghasilkan Plastik dan empat langkah, hasil berhasil masuk ke formulir.
