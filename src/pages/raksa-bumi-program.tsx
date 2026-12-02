@@ -38,7 +38,7 @@ export default function RaksaBumiProgramPage() {
             <img src={p.foto} alt={p.fotoAlt} className="absolute inset-0 h-full w-full object-cover" />
             <div className="na-hero-scrim absolute inset-0" />
             <div className="relative mx-auto w-full max-w-6xl px-4 pb-10 sm:px-6">
-              <p className="na-mono text-[11px] uppercase tracking-[0.2em]" style={{ color: "var(--na-warm)" }}>Program {p.nomor}</p>
+              <p className="na-mono text-[11px] uppercase tracking-[0.2em]" style={{ color: "var(--na-warm)" }}>Program Raksa Bumi</p>
               <h1 className="na-display mt-2 text-2xl uppercase leading-tight sm:text-3xl" style={{ color: "var(--na-hero-ink)" }}>{p.namaSunda}</h1>
               <p className="mt-2 text-sm font-semibold sm:text-base" style={{ color: "var(--na-hero-muted)" }}>{p.judul}</p>
             </div>

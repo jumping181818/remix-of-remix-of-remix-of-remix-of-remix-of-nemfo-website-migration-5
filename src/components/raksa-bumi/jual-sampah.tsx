@@ -43,7 +43,7 @@ export function JualSampahRaksa() {
         </button>; })}
       </div>
       <ol className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-        {LANGKAH_JUAL_SAMPAH.map((l, i) => <li key={l.judul} className="border-l-2 pl-3"><p className="rb-section-kicker text-xs">Langkah {i + 1}</p><p className="mt-1 text-sm font-bold">{l.judul}</p><p className="rb-section-muted mt-1 text-xs leading-relaxed">{l.isi}</p></li>)}
+        {LANGKAH_JUAL_SAMPAH.map((l) => <li key={l.judul} className="border-l-2 pl-3"><p className="text-sm font-bold">{l.judul}</p><p className="rb-section-muted mt-1 text-xs leading-relaxed">{l.isi}</p></li>)}
       </ol>
     </section>
     <form onSubmit={periksa} className="grid gap-8 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">

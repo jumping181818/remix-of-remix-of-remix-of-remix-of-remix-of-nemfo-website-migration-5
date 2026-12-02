@@ -2482,3 +2482,8 @@ html, body, #root {
 .rb-section-content .na-display { font-size: 1.25rem; line-height: 1.35; }
 .rb-section-content button { white-space: normal; }
 @media (min-width: 640px) { .rb-section-content > section > div { padding: 2rem; } .rb-section-content .na-display { font-size: 1.5rem; } }
+
+/* Raksa Bumi: font web biasa (bukan gaya display/mono) */
+.rb-app, .rb-app .na-display, .rb-app .na-mono, .rb-app input, .rb-app textarea, .rb-app select, .rb-app button { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+.rb-app .na-display { font-weight: 700; letter-spacing: 0; }
+.rb-app .na-mono { font-weight: 600; letter-spacing: .02em !important; text-transform: none; }

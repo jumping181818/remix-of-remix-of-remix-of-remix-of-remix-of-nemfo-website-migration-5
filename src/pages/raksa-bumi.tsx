@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ArrowUpRight, BookOpen, CalendarDays, Droplets, Footprints, HandHeart, Info, Leaf, Map, MapPin, Recycle, Search, Sparkles, Sprout, Trees, Users, Waves, type LucideIcon } from "lucide-react";
+import { ArrowUpRight, BookOpen, CalendarDays, Droplets, Footprints, HandHeart, Info, Leaf, Map, MapPin, Recycle, Search, Camera, Sprout, Trees, Users, Waves, type LucideIcon } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { PembukaRaksa } from "@/components/raksa-bumi/pembuka-raksa";
 import { AppShellRaksa } from "@/components/raksa-bumi/app-shell";
@@ -123,7 +123,7 @@ export default function RaksaBumiPage() {
 
       {/* Sorotan Jual Sampah + AI */}
       <Link href="/raksa-bumi/jual-sampah" className="rb-card mt-7 grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-3 rounded-3xl p-4">
-        <span className="rb-ikon-bulat"><Sparkles className="h-5 w-5" /></span>
+        <span className="rb-ikon-bulat"><Camera className="h-5 w-5" /></span>
         <span className="min-w-0">
           <span className="na-mono block text-[9px] uppercase tracking-[0.15em]" style={{ color: "var(--na-accent)" }}>Baru · Jual Sampah</span>
           <span className="block text-sm font-bold">Foto sampahmu, kami bantu pilah</span>
@@ -139,10 +139,9 @@ export default function RaksaBumiPage() {
           <Link href="/raksa-bumi/peta" className="text-xs font-bold" style={{ color: "var(--na-accent)" }}>Buka peta</Link>
         </div>
         <ol className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          {RAKSA_BUMI.bentang.map((b, i) => (
+          {RAKSA_BUMI.bentang.map((b) => (
             <li key={b.id} className="rb-card relative rounded-2xl p-4">
-              <span className="na-display absolute right-4 top-3 text-2xl opacity-20">0{i + 1}</span>
-              <p className="na-mono text-[9px] uppercase tracking-[0.15em]" style={{ color: "var(--na-accent)" }}>{b.ketinggian} · {b.wilayah}</p>
+              <p className="na-mono text-[9px] uppercase tracking-[0.15em]" style={{ color: "var(--na-accent)" }}>{b.wilayah}</p>
               <p className="mt-1 text-sm font-bold">{b.judul}</p>
               <p className="mt-1 text-xs leading-relaxed" style={{ color: "var(--na-muted)" }}>{b.aksi}</p>
             </li>
@@ -194,7 +193,7 @@ export default function RaksaBumiPage() {
               <button key={p.id} type="button" onClick={() => navigate(`/raksa-bumi/${p.id}`)} className="rb-card w-[72%] shrink-0 snap-center sm:w-[44%] lg:w-[31%] xl:w-[23%] overflow-hidden rounded-3xl text-left">
                 <img src={p.foto} alt={p.fotoAlt} loading="lazy" className="h-40 w-full object-cover" />
                 <div className="p-4">
-                  <p className="na-mono text-[9px] uppercase tracking-[0.15em]" style={{ color: "var(--na-accent)" }}>{p.nomor} · {p.lokasiGarut}</p>
+                  <p className="na-mono text-[9px] uppercase tracking-[0.15em]" style={{ color: "var(--na-accent)" }}>{p.lokasiGarut}</p>
                   <p className="na-display mt-1 text-base">{p.namaSunda}</p>
                   <p className="mt-0.5 line-clamp-2 text-xs" style={{ color: "var(--na-muted)" }}>{p.judul}</p>
                   <span className="na-btn-primary mt-3 flex w-full justify-center rounded-full py-2.5 text-xs font-bold">Lihat Program</span>

@@ -32,7 +32,7 @@ export default function RaksaBumiMenuPage({ halaman }: { halaman: string }) {
         <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
           {filterProgramGarut(zona).map((p) => <Link key={p.id} href={`/raksa-bumi/${p.id}`} className="rb-card overflow-hidden rounded-lg">
             <img src={p.foto} alt={p.fotoAlt} className="aspect-video w-full object-cover" loading="lazy" />
-            <div className="p-5"><p className="rb-section-kicker">{p.nomor} · {p.namaSunda}</p><h2 className="na-display mt-2 text-lg">{p.judul}</h2><p className="rb-section-muted mt-3 text-sm leading-relaxed">{p.ringkas}</p><p className="rb-section-kicker mt-4 flex items-start gap-2"><MapPin className="mt-0.5 h-4 w-4 shrink-0" />{p.lokasiGarut}</p><span className="mt-5 inline-flex items-center gap-2 text-sm font-bold">Buka program<ArrowUpRight className="h-4 w-4" /></span></div>
+            <div className="p-5"><p className="rb-section-kicker">{p.namaSunda}</p><h2 className="na-display mt-2 text-lg">{p.judul}</h2><p className="rb-section-muted mt-3 text-sm leading-relaxed">{p.ringkas}</p><p className="rb-section-kicker mt-4 flex items-start gap-2"><MapPin className="mt-0.5 h-4 w-4 shrink-0" />{p.lokasiGarut}</p><span className="mt-5 inline-flex items-center gap-2 text-sm font-bold">Buka program<ArrowUpRight className="h-4 w-4" /></span></div>
           </Link>)}
         </div>
       </main>}
